@@ -1,0 +1,501 @@
+hotel_id,hotel_name,district,city,hotel_category,base_price_inr,seasonal_price_multiplier,rating,review_count,amenities,distance_from_main_attraction_km
+WW-UTK-001,The Naini Pine Retreat,Nainital,Nainital,Mid-range,2485,1.45,4.3,312,"wifi, heater, mountain_view, restaurant, parking",1.4
+WW-UTK-002,Bhimtal Lakeside Homestay,Nainital,Bhimtal,Budget,1140,1.25,4.1,189,"wifi, geyser, lake_view, home_cooked_meals",0.5
+WW-UTK-003,Sattal Forest Edge Resort,Nainital,Sattal,Luxury,5490,1.55,4.6,428,"wifi, heater, bonfire, forest_view, spa, restaurant, trekking_guide",2.8
+WW-UTK-004,Mallital Heritage Inn,Nainital,Nainital,Mid-range,2930,1.60,4.2,510,"wifi, room_heater, balcony, cafe, laundry",0.3
+WW-UTK-005,Pangot Birding Lodge,Nainital,Pangot,Mid-range,3175,1.35,4.7,274,"bonfire, binoculars_rental, mountain_view, organic_dining, heater",0.8
+WW-UTK-006,Mukteshwar Orchard Villa,Nainital,Mukteshwar,Luxury,6240,1.50,4.8,395,"wifi, fireplace, himalayan_view, orchard_walk, gourmet_kitchen, parking",1.9
+WW-UTK-007,Snow View Backpackers Hostel,Nainital,Nainital,Budget,865,1.40,4.0,640,"wifi, shared_lounge, locker, geyser, cafe",1.1
+WW-UTK-008,Naukuchiatal Lotus Bay Resort,Nainital,Naukuchiatal,Luxury,4820,1.45,4.5,330,"wifi, pool, lake_view, kayaking, restaurant, spa, parking",0.4
+WW-UTK-009,Ramgarh Apple Blossom Cottage,Nainital,Ramgarh,Mid-range,2650,1.30,4.4,156,"wifi, heater, valley_view, garden, bonfire",2.2
+WW-UTK-010,Ayarpatta Woodside Hotel,Nainital,Nainital,Budget,1390,1.50,3.8,215,"wifi, geyser, parking, room_service",1.7
+WW-UTK-011,Jeolikote Butterfly Haven,Nainital,Jeolikote,Mid-range,2110,1.20,4.3,142,"wifi, garden, bird_watching, restaurant, parking",3.5
+WW-UTK-012,Tiffin Top Ridge Chalet,Nainital,Nainital,Luxury,7150,1.65,4.7,298,"wifi, private_deck, fireplace, mountain_view, butler_service, spa",0.9
+WW-UTK-013,Bhowali Pine Crest Stay,Nainital,Bhowali,Budget,1080,1.15,3.9,178,"wifi, geyser, balcony, tea_maker, parking",1.2
+WW-UTK-014,Kainchi Dham Pilgrim Rest House,Nainital,Bhowali,Budget,950,1.40,4.2,890,"geyser, pure_veg_dining, parking, luggage_storage",0.4
+WW-UTK-015,Khurpatal Emerald View Inn,Nainital,Khurpatal,Mid-range,1980,1.30,4.1,124,"wifi, lake_view, heater, bonfire, parking",0.6
+WW-UTK-016,Tallital Lakefront Residency,Nainital,Nainital,Mid-range,3340,1.55,4.3,475,"wifi, lake_view, heater, restaurant, elevator",0.2
+WW-UTK-017,Chauli Ki Jali Cliff Resort,Nainital,Mukteshwar,Luxury,5890,1.50,4.6,310,"wifi, cliff_view, bonfire, heater, restaurant, yoga_deck",0.7
+WW-UTK-018,Naini Valley Budget Rooms,Nainital,Nainital,Budget,1275,1.45,3.7,340,"wifi, geyser, tv, room_service",1.5
+WW-UTK-019,Ghorakhal Bell Temple View Stay,Nainital,Bhowali,Mid-range,2290,1.25,4.2,163,"wifi, heater, mountain_view, terrace, parking",1.0
+WW-UTK-020,Corbett Gateway Resort Kaladhungi,Nainital,Kaladhungi,Luxury,4650,1.40,4.5,412,"wifi, pool, ac, jungle_safari_desk, restaurant, bonfire",4.2
+WW-UTK-021,Dhanachuli Himalayan Mist Retreat,Nainital,Dhanachuli,Luxury,6780,1.45,4.8,219,"wifi, fireplace, snow_peak_view, library, organic_cafe, spa",2.5
+WW-UTK-022,Bhimtal Island Vista Hotel,Nainital,Bhimtal,Mid-range,2740,1.35,4.2,288,"wifi, lake_view, restaurant, boat_transfer, parking",0.3
+WW-UTK-023,Kilbury Forest Canopy Camp,Nainital,Nainital,Mid-range,2560,1.40,4.5,195,"bonfire, heater, forest_trail, outdoor_dining, solar_power",3.8
+WW-UTK-024,Nathuakhan Stone Cottage,Nainital,Ramgarh,Budget,1460,1.25,4.4,112,"wifi, heater, valley_view, kitchen_access, garden",1.6
+WW-UTK-025,Cheena Peak View Manor,Nainital,Nainital,Luxury,7890,1.60,4.9,364,"wifi, heated_pool, spa, panoramic_view, fine_dining, valet_parking",2.1
+WW-UTK-026,Landour Clocktower Heritage Stay,Dehradun,Mussoorie,Luxury,6920,1.60,4.8,445,"wifi, fireplace, colonial_architecture, mountain_view, bakery_cafe, heater",0.6
+WW-UTK-027,Camel's Back Mist Residency,Dehradun,Mussoorie,Mid-range,3120,1.50,4.3,520,"wifi, heater, valley_view, restaurant, parking",0.5
+WW-UTK-028,Kempty Falls Riverside Lodge,Dehradun,Mussoorie,Budget,1320,1.45,3.9,380,"wifi, geyser, waterfall_view, parking, cafe",0.8
+WW-UTK-029,Library Bazaar Comfort Inn,Dehradun,Mussoorie,Mid-range,2680,1.55,4.1,615,"wifi, room_heater, central_location, restaurant, laundry",0.2
+WW-UTK-030,Lal Tibba Cloud Nine Villa,Dehradun,Mussoorie,Luxury,8250,1.65,4.9,310,"wifi, telescope_deck, fireplace, himalayan_view, spa, private_chef",0.4
+WW-UTK-031,Gun Hill Gondola View Hotel,Dehradun,Mussoorie,Mid-range,2890,1.50,4.2,490,"wifi, heater, balcony, restaurant, travel_desk",0.3
+WW-UTK-032,Hathipaon Cedar Woods Resort,Dehradun,Mussoorie,Luxury,5640,1.45,4.6,275,"wifi, bonfire, forest_view, spa, heater, adventure_activities",3.4
+WW-UTK-033,Picture Palace Budget Stay,Dehradun,Mussoorie,Budget,1190,1.50,3.8,430,"wifi, geyser, tv, room_service",0.4
+WW-UTK-034,George Everest Base Camp Cottages,Dehradun,Mussoorie,Mid-range,3390,1.40,4.5,230,"bonfire, heater, mountain_view, trekking_guide, cafe",1.2
+WW-UTK-035,Barlowganj Pine Slope Homestay,Dehradun,Mussoorie,Budget,1450,1.30,4.3,168,"wifi, heater, garden, home_cooked_meals, parking",2.7
+WW-UTK-036,Sister's Bazaar Cozy Attic,Dehradun,Mussoorie,Mid-range,3450,1.55,4.7,290,"wifi, wood_stove, mountain_view, library, cafe",0.3
+WW-UTK-037,Company Garden Green View Hotel,Dehradun,Mussoorie,Budget,1280,1.35,4.0,315,"wifi, geyser, garden_view, parking, restaurant",0.6
+WW-UTK-038,Dhanaulti Eco Deodar Retreat,Tehri Garhwal,Mussoorie,Mid-range,2790,1.45,4.4,350,"bonfire, heater, snow_view, eco_cottages, restaurant",1.5
+WW-UTK-039,The Savoy Ridge Grandeur,Dehradun,Mussoorie,Luxury,8950,1.65,4.8,680,"wifi, spa, fine_dining, billiard_room, fireplace, valet_parking, heater",0.5
+WW-UTK-040,Bhatta Falls Valley Inn,Dehradun,Mussoorie,Budget,1095,1.25,3.9,210,"wifi, geyser, valley_view, parking, snack_bar",1.1
+WW-UTK-041,Char Dukan Pineview Cottage,Dehradun,Mussoorie,Mid-range,3250,1.55,4.6,245,"wifi, heater, balcony, forest_view, cafe",0.2
+WW-UTK-042,Cloud End Sanctuary Resort,Dehradun,Mussoorie,Luxury,6180,1.50,4.7,322,"wifi, bonfire, jungle_trail, spa, mountain_view, restaurant",1.8
+WW-UTK-043,Kulri Bazaar Traveller's Nest,Dehradun,Mussoorie,Budget,980,1.45,3.7,510,"wifi, geyser, locker, shared_balcony",0.3
+WW-UTK-044,Jharipani Waterfall Crest Hotel,Dehradun,Mussoorie,Mid-range,2150,1.30,4.2,185,"wifi, heater, valley_view, parking, restaurant",2.9
+WW-UTK-045,Happy Valley Tibetan Retreat,Dehradun,Mussoorie,Mid-range,2490,1.40,4.5,260,"wifi, heater, monastery_view, meditation_hall, organic_cafe",0.7
+WW-UTK-046,Mussoorie Lake View Residency,Dehradun,Mussoorie,Budget,1420,1.35,4.0,295,"wifi, geyser, lake_view, parking, restaurant",0.5
+WW-UTK-047,Sirsarali Ridge Luxury Villas,Dehradun,Mussoorie,Luxury,7420,1.55,4.8,190,"wifi, private_jacuzzi, fireplace, panoramic_view, butler_service, parking",4.1
+WW-UTK-048,Mall Road Silver Oak Hotel,Dehradun,Mussoorie,Mid-range,3080,1.55,4.1,540,"wifi, heater, restaurant, elevator, travel_desk",0.1
+WW-UTK-049,Kincraig Sunset Point Inn,Dehradun,Mussoorie,Budget,1360,1.40,3.9,240,"wifi, geyser, sunset_view, parking",1.4
+WW-UTK-050,Pari Tibba Mystique Chalet,Dehradun,Mussoorie,Luxury,5990,1.50,4.6,215,"wifi, bonfire, mountain_view, heater, stargazing_deck, gourmet_dining",2.3
+WW-UTK-051,Tapovan Ganga Breeze Hostel,Tehri Garhwal,Rishikesh,Budget,920,1.40,4.3,785,"wifi, ac, rooftop_cafe, yoga_space, locker",0.4
+WW-UTK-052,Laxman Jhula Cliffside Retreat,Pauri Garhwal,Rishikesh,Mid-range,2740,1.45,4.4,412,"wifi, ac, river_view, cafe, rafting_desk",0.2
+WW-UTK-053,Shivpuri Whitewater Luxury Camp,Tehri Garhwal,Rishikesh,Luxury,5890,1.50,4.7,340,"pool, ac, private_beach_access, bonfire, rafting, organic_dining",14.5
+WW-UTK-054,Swarg Ashram Serenity Ashram Stay,Pauri Garhwal,Rishikesh,Budget,1180,1.30,4.5,520,"wifi, geyser, meditation_hall, sattvic_meals, river_access",0.3
+WW-UTK-055,Narendra Nagar Himalayan Spa Resort,Tehri Garhwal,Rishikesh,Luxury,9450,1.55,4.9,495,"infinity_pool, ayurveda_spa, valley_view, fine_dining, helipad, yoga_pavilion",16.2
+WW-UTK-056,Triveni Ghat Pilgrim Residency,Dehradun,Rishikesh,Budget,1090,1.35,3.9,610,"wifi, ac, geyser, pure_veg_restaurant, parking",0.3
+WW-UTK-057,Neelkanth Forest Canopy Resort,Pauri Garhwal,Rishikesh,Mid-range,3150,1.30,4.4,245,"wifi, pool, forest_view, bonfire, restaurant, parking",8.4
+WW-UTK-058,Ram Jhula Heritage Haveli,Tehri Garhwal,Rishikesh,Mid-range,2490,1.45,4.2,390,"wifi, ac, ganga_view, terrace, ayurvedic_massage",0.2
+WW-UTK-059,Byasi Riverside Boutique Villas,Tehri Garhwal,Rishikesh,Luxury,6720,1.45,4.8,215,"wifi, plunge_pool, river_view, bonfire, private_deck, gourmet_dining",24.0
+WW-UTK-060,Muni Ki Reti Yoga & Wellness Inn,Tehri Garhwal,Rishikesh,Mid-range,2180,1.40,4.5,318,"wifi, ac, yoga_shala, herbal_tea_bar, laundry",0.6
+WW-UTK-061,Har Ki Pauri Ganga Darshan Hotel,Haridwar,Haridwar,Mid-range,2850,1.50,4.2,840,"wifi, ac, ghat_view, pure_veg_dining, elevator, luggage_storage",0.1
+WW-UTK-062,Kankhal Royal Heritage Palace,Haridwar,Haridwar,Luxury,6480,1.35,4.7,375,"wifi, pool, ac, heritage_courtyard, spa, fine_dining, valet_parking",3.4
+WW-UTK-063,Mansa Devi Foothill Budget Inn,Haridwar,Haridwar,Budget,985,1.40,3.8,490,"wifi, ac, geyser, travel_desk, room_service",0.5
+WW-UTK-064,Bhimagoda Kund Riverfront Stay,Haridwar,Haridwar,Mid-range,2190,1.35,4.1,310,"wifi, ac, river_view, parking, restaurant",1.2
+WW-UTK-065,Shantikunj Spiritual Retreat Lodge,Haridwar,Haridwar,Budget,1240,1.30,4.3,425,"wifi, ac, yoga_hall, pure_veg_dining, garden, parking",5.6
+WW-UTK-066,Chandi Ghat Ganges Spa Resort,Haridwar,Haridwar,Luxury,5390,1.40,4.6,290,"wifi, pool, ac, private_ghat, ayurveda_spa, restaurant, parking",2.1
+WW-UTK-067,Railway Road Transit Comfort Hotel,Haridwar,Haridwar,Budget,1120,1.25,3.7,670,"wifi, ac, geyser, 24hr_checkin, restaurant",1.8
+WW-UTK-068,Motichur Rajaji Edge Resort,Haridwar,Haridwar,Luxury,4920,1.30,4.5,230,"wifi, pool, ac, safari_booking, bonfire, lawn, restaurant",7.5
+WW-UTK-069,Saptarishi Ashram Road Boutique Inn,Haridwar,Haridwar,Mid-range,2540,1.35,4.3,275,"wifi, ac, ganga_view, rooftop_dining, parking",4.3
+WW-UTK-070,Jwalapur Business & Pilgrim Suites,Haridwar,Haridwar,Mid-range,1890,1.20,4.0,195,"wifi, ac, conference_room, restaurant, parking",5.2
+WW-UTK-071,Rajpur Road Colonial Boutique Hotel,Dehradun,Dehradun,Luxury,5750,1.25,4.6,460,"wifi, pool, ac, fine_dining, bar, fitness_center, valet_parking",2.4
+WW-UTK-072,Robber's Cave Stream Side Resort,Dehradun,Dehradun,Mid-range,2680,1.30,4.2,315,"wifi, ac, garden, cafe, parking, kids_play_area",0.6
+WW-UTK-073,Clock Tower City Center Budget Stay,Dehradun,Dehradun,Budget,1050,1.15,3.8,540,"wifi, ac, geyser, elevator, room_service",0.3
+WW-UTK-074,Sahastradhara Sulphur Spring Inn,Dehradun,Dehradun,Mid-range,2340,1.35,4.1,280,"wifi, ac, hill_view, restaurant, parking",0.5
+WW-UTK-075,FRI Forest View Executive Suites,Dehradun,Dehradun,Luxury,4890,1.20,4.5,335,"wifi, ac, spa, greenery_view, restaurant, gym, parking",1.1
+WW-UTK-076,Clement Town Monastery View Homestay,Dehradun,Dehradun,Budget,1290,1.20,4.4,190,"wifi, ac, balcony, home_cooked_meals, parking",0.8
+WW-UTK-077,Malsi Deer Park Pine Resort,Dehradun,Dehradun,Luxury,6340,1.35,4.7,295,"wifi, heated_pool, ac, mountain_view, spa, fine_dining",1.4
+WW-UTK-078,ISBT Transit Lodge Dehradun,Dehradun,Dehradun,Budget,890,1.15,3.6,710,"wifi, ac, geyser, 24hr_desk, parking",6.8
+WW-UTK-079,Chakrata Tiger Falls Eco Camp,Dehradun,Chakrata,Mid-range,2590,1.45,4.5,220,"bonfire, heater, waterfall_trek, mountain_view, organic_meals",2.3
+WW-UTK-080,Deoban Alpine Cedar Cabins,Dehradun,Chakrata,Luxury,4780,1.50,4.7,165,"fireplace, snow_peak_view, forest_trail, gourmet_dining, heater",3.9
+WW-UTK-081,Auli Ski Slope Alpine Chalet,Chamoli,Auli,Luxury,7650,1.65,4.8,380,"wifi, central_heating, ski_equipment_rental, nanda_devi_view, spa, restaurant",0.3
+WW-UTK-082,Joshimath Nanda Devi Base Lodge,Chamoli,Joshimath,Mid-range,2450,1.50,4.2,410,"wifi, heater, mountain_view, travel_desk, restaurant, parking",1.1
+WW-UTK-083,Badrinath Alaknanda Pilgrim Inn,Chamoli,Badrinath,Budget,1380,1.60,4.0,590,"geyser, room_heater, pure_veg_dining, oxygen_support, luggage_storage",0.4
+WW-UTK-084,Chopta Tungnath Meadows Camp,Rudraprayag,Chopta,Mid-range,2290,1.55,4.6,345,"bonfire, heated_tents, himalayan_view, trek_guide, dining_tent",1.5
+WW-UTK-085,Gopeshwar Valley Mist Residency,Chamoli,Gopeshwar,Budget,1150,1.25,3.9,175,"wifi, geyser, valley_view, restaurant, parking",0.9
+WW-UTK-086,Mana Village Last Cafe & Homestay,Chamoli,Badrinath,Budget,1250,1.55,4.4,210,"geyser, heater, local_garhwali_food, mountain_view",0.2
+WW-UTK-087,Auli Gorson Bugyal Luxury Igloo Stay,Chamoli,Auli,Luxury,8490,1.70,4.9,195,"heated_glass_dome, snow_view, bonfire, private_dining, ski_pass_desk",0.8
+WW-UTK-088,Pipalkoti Highway Transit Hotel,Chamoli,Pipalkoti,Budget,1040,1.35,3.8,320,"wifi, geyser, parking, restaurant, 24hr_checkin",18.5
+WW-UTK-089,Harsil Bhagirathi Apple Orchard Resort,Uttarkashi,Harsil,Luxury,5940,1.55,4.7,260,"wifi, heater, river_view, apple_orchard, bonfire, restaurant",0.6
+WW-UTK-090,Gangotri Glacier View Pilgrim Lodge,Uttarkashi,Gangotri,Budget,1340,1.60,4.1,430,"geyser, heater, pure_veg_meals, medical_aid, temple_view",0.3
+WW-UTK-091,Uttarkashi Vishwanath Ghat Residency,Uttarkashi,Uttarkashi,Mid-range,2120,1.40,4.2,285,"wifi, heater, river_view, restaurant, parking",0.5
+WW-UTK-092,Sankri Kedarkantha Base Camp Lodge,Uttarkashi,Sankri,Budget,1190,1.55,4.5,470,"bonfire, heater, gear_rental, mountain_view, home_cooked_meals",0.4
+WW-UTK-093,Dayara Bugyal Alpine Meadows Retreat,Uttarkashi,Barsu,Mid-range,2890,1.45,4.6,180,"heater, bonfire, snow_peak_view, trek_guide, dining_hall",2.1
+WW-UTK-094,Barkot Yamunotri Gateway Hotel,Uttarkashi,Barkot,Mid-range,2350,1.50,4.1,310,"wifi, heater, valley_view, pure_veg_restaurant, parking",1.2
+WW-UTK-095,Dharali Riverside Cedar Cottages,Uttarkashi,Harsil,Mid-range,3180,1.50,4.5,195,"heater, river_view, bonfire, orchard_walk, cafe",1.8
+WW-UTK-096,Janki Chatti Pilgrim Rest House,Uttarkashi,Yamunotri,Budget,1280,1.60,3.9,365,"geyser, heater, pure_veg_dining, pony_booking_desk",0.5
+WW-UTK-097,Mori Tons River Adventure Camp,Uttarkashi,Mori,Mid-range,2490,1.35,4.4,150,"bonfire, river_rafting, forest_view, outdoor_dining, solar_lighting",0.7
+WW-UTK-098,Nelong Valley Borderland Heritage Stay,Uttarkashi,Harsil,Luxury,5420,1.50,4.6,135,"fireplace, mountain_view, permit_assistance, gourmet_dining, heater",4.5
+WW-UTK-099,Maneri Dam Lakeview Inn,Uttarkashi,Uttarkashi,Budget,990,1.30,3.8,140,"wifi, geyser, lake_view, parking, restaurant",12.4
+WW-UTK-100,Gangnani Thermal Spring Boutique Lodge,Uttarkashi,Gangnani,Mid-range,2650,1.45,4.3,215,"heater, hot_spring_access, valley_view, restaurant, parking",0.3
+WW-UTK-101,Kasar Devi Cosmic Ridge Cottages,Almora,Almora,Mid-range,2840,1.40,4.6,342,"wifi, heater, himalayan_view, meditation_deck, organic_cafe, parking",0.4
+WW-UTK-102,Binsar Zero Point Oak Sanctuary,Almora,Binsar,Luxury,6450,1.50,4.8,268,"fireplace, forest_view, guided_birding, gourmet_dining, solar_heating",1.2
+WW-UTK-103,Ranikhet Chaubatia Orchard Retreat,Almora,Ranikhet,Luxury,5580,1.45,4.7,315,"wifi, heater, apple_orchard, mountain_view, spa, restaurant, parking",1.8
+WW-UTK-104,Jageshwar Deodar Heritage Lodge,Almora,Jageshwar,Mid-range,2190,1.35,4.4,290,"wifi, heater, temple_view, pure_veg_dining, bonfire, parking",0.3
+WW-UTK-105,Bright End Corner Sunset Inn,Almora,Almora,Budget,1180,1.30,4.0,415,"wifi, geyser, sunset_view, balcony, room_service",0.5
+WW-UTK-106,Kausani Tea Estate Heritage Bungalow,Bageshwar,Kausani,Luxury,5190,1.45,4.7,284,"wifi, fireplace, trishul_peak_view, tea_tasting, garden, restaurant",0.9
+WW-UTK-107,Katarmal Sun Temple Valley Homestay,Almora,Almora,Budget,990,1.25,4.3,164,"wifi, geyser, valley_view, kumaoni_thali, parking",1.4
+WW-UTK-108,Majkhali Golf Course View Villa,Almora,Ranikhet,Mid-range,3120,1.40,4.5,210,"wifi, heater, pine_forest_view, terrace, bonfire, parking",2.6
+WW-UTK-109,Dwarahat Himalayan Yogic Retreat,Almora,Dwarahat,Budget,1340,1.20,4.4,148,"wifi, geyser, yoga_hall, herbal_garden, sattvic_meals",1.1
+WW-UTK-110,Sitlakhet Pine & Rhododendron Stay,Almora,Sitlakhet,Mid-range,2460,1.35,4.5,192,"heater, bonfire, orchard_walk, mountain_view, home_cooked_meals",0.7
+WW-UTK-111,Munsiyari Panchachuli Snow View Resort,Pithoragarh,Munsiyari,Luxury,5890,1.55,4.8,330,"heater, panchachuli_view, bonfire, telescope_deck, restaurant, parking",1.1
+WW-UTK-112,Khaliya Top Alpine Base Camp,Pithoragarh,Munsiyari,Mid-range,2380,1.50,4.6,245,"bonfire, heated_tents, snow_peak_view, trek_guide, dining_tent",3.2
+WW-UTK-113,Pithoragarh Soar Valley Residency,Pithoragarh,Pithoragarh,Mid-range,1950,1.25,4.1,275,"wifi, heater, valley_view, restaurant, elevator, parking",0.8
+WW-UTK-114,Chaukori Tea Garden Hill Cottages,Pithoragarh,Chaukori,Mid-range,2690,1.40,4.5,220,"wifi, heater, tea_garden_view, bonfire, terrace, restaurant",0.5
+WW-UTK-115,Dharchula Kali River Border Inn,Pithoragarh,Dharchula,Budget,1080,1.35,3.9,310,"wifi, geyser, river_view, permit_desk, pure_veg_restaurant",0.6
+WW-UTK-116,Birthi Falls Mist View Lodge,Pithoragarh,Munsiyari,Budget,1290,1.40,4.3,185,"geyser, waterfall_view, bonfire, parking, cafe",0.4
+WW-UTK-117,Patal Bhuvaneshwar Cave Retreat,Pithoragarh,Gangolihat,Budget,1140,1.30,4.2,230,"geyser, heater, pine_forest_view, pure_veg_dining, parking",0.7
+WW-UTK-118,Didihat Kumaon Ridge Homestay,Pithoragarh,Didihat,Budget,940,1.20,4.4,118,"wifi, geyser, mountain_view, organic_meals, garden",1.5
+WW-UTK-119,Guptkashi Mandakini Valley Resort,Rudraprayag,Guptkashi,Mid-range,2950,1.65,4.3,460,"wifi, heater, valley_view, helipad_shuttle, pure_veg_dining, parking",1.9
+WW-UTK-120,Kedarnath Base Camp Heated Pods,Rudraprayag,Kedarnath,Mid-range,3480,1.75,4.2,520,"room_heater, oxygen_cylinder, hot_water_bags, pure_veg_meals, medical_desk",0.4
+WW-UTK-121,Sonprayag Pilgrim Transit Lodge,Rudraprayag,Sonprayag,Budget,1450,1.70,3.8,680,"geyser, heater, luggage_cloakroom, pure_veg_restaurant, 24hr_desk",0.3
+WW-UTK-122,Ukhimath Omkareshwar Heritage Stay,Rudraprayag,Ukhimath,Budget,1160,1.45,4.3,240,"wifi, geyser, heater, temple_view, home_cooked_meals",0.5
+WW-UTK-123,Triyuginarayan Eternal Flame Cottages,Rudraprayag,Triyuginarayan,Mid-range,2540,1.55,4.5,195,"heater, bonfire, mountain_view, pure_veg_dining, parking",0.6
+WW-UTK-124,Sari Village Deoriatal Trekker's Nest,Rudraprayag,Ukhimath,Budget,1050,1.45,4.6,315,"bonfire, geyser, chaukhamba_view, guide_service, local_food",1.8
+WW-UTK-125,Phata Helipad Luxury Himalayan Camp,Rudraprayag,Phata,Luxury,6850,1.70,4.6,275,"heated_swiss_tents, helipad_access, mountain_view, spa, pure_veg_buffet",0.5
+WW-UTK-126,Rudraprayag Sangam Confluence Hotel,Rudraprayag,Rudraprayag,Mid-range,2150,1.40,4.1,350,"wifi, ac, river_confluence_view, restaurant, parking",0.4
+WW-UTK-127,Dhikuli Kosi Riverfront Jungle Resort,Nainital,Ramnagar,Luxury,7450,1.50,4.8,540,"wifi, pool, ac, river_access, jungle_safari_desk, spa, bonfire",1.5
+WW-UTK-128,Jim Corbett Bijrani Gate Eco Lodge,Nainital,Ramnagar,Mid-range,3290,1.45,4.5,410,"wifi, pool, ac, wildlife_library, bonfire, restaurant, parking",0.8
+WW-UTK-129,Kyari Village Corbett Forest Camp,Nainital,Ramnagar,Mid-range,2640,1.35,4.6,285,"bonfire, nature_walk, bird_watching, organic_dining, ac",4.2
+WW-UTK-130,Ramnagar Township Budget Safari Inn,Nainital,Ramnagar,Budget,1220,1.30,3.9,490,"wifi, ac, geyser, safari_booking, parking, restaurant",2.4
+WW-UTK-131,Marchula Ramganga Wilderness Retreat,Pauri Garhwal,Ramnagar,Luxury,8120,1.50,4.9,235,"private_plunge_pool, river_view, mahseer_fishing, spa, fine_dining, ac",18.5
+WW-UTK-132,Kashipur Industrial & Business Suites,Udham Singh Nagar,Kashipur,Mid-range,2390,1.15,4.1,320,"wifi, ac, conference_hall, gym, restaurant, valet_parking",1.6
+WW-UTK-133,Rudrapur SIDCUL Executive Hotel,Udham Singh Nagar,Rudrapur,Luxury,4580,1.15,4.4,445,"wifi, pool, ac, business_center, bar, fitness_center, airport_shuttle",2.1
+WW-UTK-134,Pantnagar Airport Transit Residency,Udham Singh Nagar,Pantnagar,Budget,1350,1.15,3.8,260,"wifi, ac, geyser, airport_pickup, restaurant, parking",1.2
+WW-UTK-135,Nanakmatta Gurudwara Pilgrim Stay,Udham Singh Nagar,Nanakmatta,Budget,880,1.25,4.3,390,"wifi, ac, geyser, parking, pure_veg_dining",0.4
+WW-UTK-136,Tehri Lake Floating Luxury Huts,Tehri Garhwal,New Tehri,Luxury,7890,1.55,4.7,415,"floating_deck, lake_view, water_sports, heater, restaurant, boat_transfer",0.2
+WW-UTK-137,Kanatal Pine Ridge Glamping Resort,Tehri Garhwal,Kanatal,Luxury,5420,1.50,4.6,360,"heated_tents, bonfire, himalayan_view, zip_lining, cafe, parking",0.9
+WW-UTK-138,Chamba Apple Valley Hill Hotel,Tehri Garhwal,Chamba,Mid-range,2240,1.35,4.2,245,"wifi, heater, valley_view, restaurant, terrace, parking",0.7
+WW-UTK-139,New Tehri Dam Vista Residency,Tehri Garhwal,New Tehri,Mid-range,2590,1.40,4.3,310,"wifi, heater, dam_view, balcony, restaurant, parking",1.3
+WW-UTK-140,Koti Colony Lakefront Budget Inn,Tehri Garhwal,New Tehri,Budget,1390,1.45,4.0,275,"wifi, geyser, lake_view, water_sports_desk, parking",0.5
+WW-UTK-141,Lansdowne Tip-N-Top Colonial Bungalow,Pauri Garhwal,Lansdowne,Luxury,5350,1.45,4.7,330,"wifi, fireplace, oak_forest_view, heritage_lounge, restaurant, parking",0.6
+WW-UTK-142,Bhulla Tal Pine Crest Hotel,Pauri Garhwal,Lansdowne,Mid-range,2680,1.40,4.3,405,"wifi, heater, lake_view, bonfire, restaurant, parking",0.4
+WW-UTK-143,Tarkeshwar Mahadev Forest Retreat,Pauri Garhwal,Lansdowne,Mid-range,2450,1.35,4.5,190,"bonfire, heater, deodar_forest_view, pure_veg_meals, trekking_trail",2.8
+WW-UTK-144,Khirsu Himalayan Panorama Lodge,Pauri Garhwal,Khirsu,Mid-range,2320,1.30,4.4,165,"wifi, heater, snow_peak_view, apple_orchard, dining_hall, parking",0.5
+WW-UTK-145,Kotdwar Sidhbali Gateway Hotel,Pauri Garhwal,Kotdwar,Budget,1190,1.20,3.9,380,"wifi, ac, geyser, pure_veg_restaurant, parking",1.4
+WW-UTK-146,Lohaghat Abbott Mount Heritage Cottage,Champawat,Lohaghat,Luxury,4950,1.35,4.7,155,"fireplace, colonial_interiors, mountain_view, library, gourmet_meals",1.1
+WW-UTK-147,Champawat Tea & Pine Residency,Champawat,Champawat,Budget,1050,1.20,4.0,140,"wifi, geyser, valley_view, restaurant, parking",0.7
+WW-UTK-148,Tanakpur Purnagiri Pilgrim Lodge,Champawat,Tanakpur,Budget,960,1.45,3.8,470,"wifi, ac, geyser, pure_veg_dining, 24hr_checkin, parking",1.8
+WW-UTK-149,Bageshwar Bagnath Sangam Hotel,Bageshwar,Bageshwar,Mid-range,1850,1.25,4.1,205,"wifi, geyser, river_confluence_view, restaurant, parking",0.3
+WW-UTK-150,Pindari Glacier Base Camp Lodge,Bageshwar,Khati,Budget,1120,1.45,4.5,175,"bonfire, solar_geyser, mountain_view, trek_guide, kumaoni_food",4.5
+WW-UTK-151,Peora Apple & Oak Farmstay,Nainital,Peora,Mid-range,2780,0.85,4.7,194,"wifi, heater, orchard_walk, organic_kumaoni_meals, mountain_view, library",1.4
+WW-UTK-152,Jilling Stone Forest Estate,Nainital,Bhimtal,Luxury,7650,0.90,4.9,142,"fireplace, forest_trail, private_deck, gourmet_dining, solar_power, butler_service",3.8
+WW-UTK-153,Bhowali Pine & Mist Boutique Villa,Nainital,Bhowali,Luxury,6420,1.45,4.8,215,"wifi, heated_pool, mountain_view, garden_terrace, restaurant, parking",1.9
+WW-UTK-154,Naukuchiatal Paragliding Base Camp,Nainital,Naukuchiatal,Budget,1190,0.80,4.1,260,"wifi, geyser, bonfire, lake_view, adventure_desk, parking",0.7
+WW-UTK-155,Gagar Sunset Ridge Cottage,Nainital,Ramgarh,Mid-range,3140,1.35,4.6,178,"wifi, fireplace, pet_friendly, valley_view, terrace, parking",1.2
+WW-UTK-156,Narendra Nagar Wellness Sanctuary,Tehri Garhwal,Narendranagar,Luxury,9850,1.40,4.9,412,"infinity_pool, ayurveda_spa, meditation_pavilion, organic_fine_dining, valley_view, helipad",2.5
+WW-UTK-157,Phool Chatti Riverside Ayurveda Lodge,Pauri Garhwal,Rishikesh,Mid-range,2960,0.85,4.6,310,"wifi, ac, ganga_access, yoga_shala, sattvic_buffet, ayurvedic_consultation",6.4
+WW-UTK-158,Mohanchatti Bungee & Creek Camp,Pauri Garhwal,Rishikesh,Budget,1080,0.80,4.0,485,"bonfire, river_stream, adventure_booking, dining_hall, parking",11.2
+WW-UTK-159,Tapovan Digital Nomad Co-Living,Tehri Garhwal,Rishikesh,Mid-range,2250,1.30,4.5,390,"high_speed_wifi, ac, coworking_deck, rooftop_cafe, laundry, power_backup",0.5
+WW-UTK-160,Kaudiyala Whitewater Rafting Suites,Tehri Garhwal,Kaudiyala,Luxury,5790,1.45,4.7,188,"pool, ac, private_beach, bonfire, river_view, multi_cuisine_restaurant",0.3
+WW-UTK-161,Haridwar Heritage Haveli by the Ghat,Haridwar,Haridwar,Luxury,6890,1.40,4.8,465,"wifi, ac, private_ghat, rooftop_cafe, spa, meditation_room, valet_parking",0.2
+WW-UTK-162,Chilla Wildlife Corridor Eco Lodge,Pauri Garhwal,Haridwar,Mid-range,2840,0.85,4.4,230,"wifi, ac, jungle_safari_desk, watchtower, bonfire, parking",8.9
+WW-UTK-163,Haridwar Monk's Hostel & Cafe,Haridwar,Haridwar,Budget,845,1.25,4.2,530,"wifi, ac, locker, rooftop_lounge, pure_veg_cafe, travel_desk",0.4
+WW-UTK-164,Dehradun Malsi Wellness Forest Retreat,Dehradun,Dehradun,Luxury,9240,1.25,4.9,380,"heated_pool, holistic_spa, forest_view, wellness_cuisine, fitness_studio, yoga_hall",1.6
+WW-UTK-165,Lakhwar Dam Hilltop Boutique Inn,Dehradun,Lakhwar,Mid-range,2490,0.85,4.4,152,"wifi, ac, dam_view, balcony, restaurant, parking",1.1
+WW-UTK-166,Landour Tibetan Heritage Guesthouse,Dehradun,Mussoorie,Mid-range,3280,1.50,4.7,275,"wifi, heater, mountain_view, library, cafe, terrace",0.4
+WW-UTK-167,Suwakholi Mist & Cedar Homestay,Dehradun,Mussoorie,Budget,1310,0.80,4.3,168,"wifi, geyser, valley_view, home_cooked_meals, parking",5.8
+WW-UTK-168,Kempty Valley Monsoon Eco Cottages,Dehradun,Mussoorie,Mid-range,2150,0.75,4.1,210,"wifi, heater, waterfall_view, garden, restaurant, parking",1.3
+WW-UTK-169,Auli Clifftop Snow Chalets,Chamoli,Auli,Luxury,8150,1.65,4.8,315,"central_heating, ski_in_out, nanda_devi_view, bonfire, restaurant, spa",0.2
+WW-UTK-170,Joshimath Auli Ropeway View Hotel,Chamoli,Joshimath,Mid-range,2680,1.45,4.3,355,"wifi, heater, cable_car_view, parking, pure_veg_restaurant",0.4
+WW-UTK-171,Ghangaria Valley of Flowers Base Inn,Chamoli,Ghangaria,Budget,1420,1.60,4.0,490,"geyser, room_heater, luggage_storage, pure_veg_dining, trek_desk",0.3
+WW-UTK-172,Govindghat Hemkund Pilgrim Lodge,Chamoli,Govindghat,Budget,1150,1.55,3.9,540,"geyser, heater, parking, pure_veg_restaurant, 24hr_checkin",0.5
+WW-UTK-173,Tapovan Hot Spring Riverside Camp,Chamoli,Joshimath,Mid-range,2340,0.85,4.4,175,"bonfire, heater, river_view, thermal_spring_walk, dining_tent",14.2
+WW-UTK-174,Har Ki Dun Taluka Forest Rest Lodge,Uttarkashi,Sankri,Budget,1260,1.50,4.5,215,"bonfire, solar_geyser, forest_view, guide_booking, local_garhwali_food",11.5
+WW-UTK-175,Raithal Goat Village Heritage Homestay,Uttarkashi,Barsu,Mid-range,2750,1.40,4.8,240,"heater, bonfire, sri_kantha_view, traditional_mud_house, organic_meals",1.6
+WW-UTK-176,Bagori Tibetan Settlement River Inn,Uttarkashi,Harsil,Budget,1380,1.45,4.4,190,"geyser, heater, bhagirathi_view, momo_cafe, parking",0.8
+WW-UTK-177,Chinyalisaur Tehri Backwater Stay,Uttarkashi,Chinyalisaur,Budget,1020,0.85,3.9,145,"wifi, geyser, lake_view, parking, restaurant",2.1
+WW-UTK-178,Binsar Khali Heritage Manor,Almora,Binsar,Luxury,6980,1.45,4.8,260,"fireplace, himalayan_panorama, guided_forest_walks, library, gourmet_dining",1.5
+WW-UTK-179,Binsar Pahari Stone Wilderness Homestay,Almora,Binsar,Mid-range,2590,0.85,4.6,185,"heater, bonfire, oak_forest_view, kumaoni_cuisine, bird_watching",2.2
+WW-UTK-180,Dhaulchina Himalayan Ridge Cottages,Almora,Almora,Mid-range,2420,1.35,4.5,160,"wifi, heater, snow_peak_view, orchard_garden, bonfire, parking",3.4
+WW-UTK-181,Chaukhutia Ramganga Valley Inn,Almora,Chaukhutia,Budget,910,0.80,4.0,130,"wifi, geyser, river_view, parking, restaurant",0.9
+WW-UTK-182,Baijnath Gomti River Heritage Stay,Bageshwar,Baijnath,Mid-range,1980,1.25,4.3,175,"wifi, geyser, temple_view, garden, pure_veg_restaurant, parking",0.4
+WW-UTK-183,Kausani Anashakti Ashram View Lodge,Bageshwar,Kausani,Budget,1240,1.35,4.2,295,"wifi, geyser, himalayan_view, terrace, pure_veg_dining",0.3
+WW-UTK-184,Sarmoli Village Community Homestay,Pithoragarh,Munsiyari,Budget,1180,1.50,4.8,310,"geyser, heater, panchachuli_view, cultural_walks, home_cooked_meals",1.3
+WW-UTK-185,Gunji Adi Kailash Base Camp Tents,Pithoragarh,Dharchula,Mid-range,3390,1.65,4.4,145,"room_heater, oxygen_support, mountain_view, permit_assistance, pure_veg_meals",0.6
+WW-UTK-186,Berinag Himalayan Tea & Mist Inn,Pithoragarh,Berinag,Budget,1060,0.85,4.2,155,"wifi, geyser, tea_garden_view, bonfire, parking",0.8
+WW-UTK-187,Madmaheshwar Ransi Trekker's Lodge,Rudraprayag,Ukhimath,Budget,980,1.45,4.5,190,"bonfire, geyser, mountain_view, trek_guide, local_food",1.2
+WW-UTK-188,Augustmuni Mandakini Riverside Hotel,Rudraprayag,Augustmuni,Mid-range,1890,1.35,4.0,265,"wifi, ac, river_view, parking, pure_veg_restaurant",0.7
+WW-UTK-189,Chopta Rohini Bugyal Eco Glamping,Rudraprayag,Chopta,Luxury,4980,1.55,4.7,210,"heated_geodesic_dome, bonfire, snow_peak_view, stargazing_deck, dining_tent",2.4
+WW-UTK-190,Corbett Dhela Zone Luxury Jungle Lodge,Nainital,Ramnagar,Luxury,7890,0.90,4.8,340,"wifi, private_pool, ac, naturalist_walks, spa, bonfire, fine_dining",1.1
+WW-UTK-191,Sitabani Forest Buffer Zone Camp,Nainital,Ramnagar,Mid-range,2740,0.85,4.5,225,"bonfire, ac, birding_trails, river_crossing, buffet_dining, parking",3.6
+WW-UTK-192,Khatima Terai Wetland Eco Resort,Udham Singh Nagar,Khatima,Mid-range,2180,1.15,4.2,165,"wifi, pool, ac, wetland_birding, restaurant, parking",2.8
+WW-UTK-193,Bazpur Highway Heritage Farmhouse,Udham Singh Nagar,Bazpur,Luxury,4650,1.15,4.5,195,"wifi, pool, ac, mango_orchard, bonfire, banquet_lawn, valet_parking",3.1
+WW-UTK-194,Dhanaulti Potato Farm Eco Cottages,Tehri Garhwal,Dhanaulti,Mid-range,2640,0.80,4.4,280,"heater, bonfire, deodar_forest_view, adventure_park_access, cafe",0.5
+WW-UTK-195,Surkanda Devi Ridge Stargazing Camp,Tehri Garhwal,Kanatal,Luxury,5290,1.50,4.7,245,"heated_swiss_tents, telescope_deck, bonfire, himalayan_view, gourmet_meals",1.4
+WW-UTK-196,Khirsu Oak & Apple Boutique Stay,Pauri Garhwal,Khirsu,Luxury,4790,1.40,4.7,150,"fireplace, chaukhamba_view, orchard_walk, library, gourmet_dining",0.7
+WW-UTK-197,Pauri Kandoliya Pine Ridge Hotel,Pauri Garhwal,Pauri,Mid-range,2050,1.25,4.2,185,"wifi, heater, himalayan_view, restaurant, parking",0.9
+WW-UTK-198,Mayawati Ashram Pine Forest Lodge,Champawat,Lohaghat,Mid-range,2290,1.30,4.6,170,"heater, forest_view, meditation_hall, library, pure_veg_dining",1.5
+WW-UTK-199,Devidhura Barahi Temple Hill Stay,Champawat,Champawat,Budget,920,1.35,4.1,135,"geyser, mountain_view, pure_veg_meals, parking",0.4
+WW-UTK-200,Kausani Rudradhari Waterfall Eco Inn,Bageshwar,Kausani,Mid-range,2360,0.85,4.4,195,"wifi, heater, waterfall_trek, valley_view, organic_cafe, parking",1.8
+WW-UTK-201,Pangot Kilbury Oak & Rhododendron Retreat,Nainital,Pangot,Luxury,6140,1.45,4.7,218,"fireplace, bird_watching_deck, forest_view, gourmet_kumaoni_dining, heater, parking",1.3
+WW-UTK-202,Bhimtal Aquarium Island View Residency,Nainital,Bhimtal,Mid-range,2390,0.85,4.1,340,"wifi, geyser, lake_view, rooftop_cafe, boat_booking, parking",0.4
+WW-UTK-203,Garampani Kosi Riverbank Pilgrim Stay,Nainital,Bhowali,Budget,1030,1.30,3.9,285,"wifi, geyser, river_view, pure_veg_dining, parking",6.8
+WW-UTK-204,Mukteshwar Bhalugaad Waterfall Eco Lodge,Nainital,Mukteshwar,Mid-range,2920,1.40,4.5,198,"heater, bonfire, waterfall_trail, orchard_view, cafe, solar_power",2.4
+WW-UTK-205,Nainital High Court Ridge Heritage Hotel,Nainital,Nainital,Luxury,7380,1.60,4.8,375,"wifi, fireplace, colonial_suite, lake_view, spa, valet_parking",1.2
+WW-UTK-206,Landour Mullingar Hill Colonial Suites,Dehradun,Mussoorie,Luxury,8490,1.60,4.9,290,"wifi, fireplace, antique_decor, valley_view, private_chef, heater",0.8
+WW-UTK-207,Mussoorie Jharipani Mist & Fern Homestay,Dehradun,Mussoorie,Budget,1240,0.80,4.3,174,"wifi, geyser, balcony, home_cooked_meals, garden",3.2
+WW-UTK-208,Camels Back Road Sunset Point Inn,Dehradun,Mussoorie,Mid-range,2860,1.50,4.2,460,"wifi, heater, sunset_view, restaurant, travel_desk",0.4
+WW-UTK-209,Koti Kanasar Deodar Meadow Camp,Dehradun,Chakrata,Mid-range,2480,1.40,4.6,158,"bonfire, heater, meadow_view, forest_trek, dining_tent",8.5
+WW-UTK-210,Dehradun Robbers Cave Bamboo Eco Cottages,Dehradun,Dehradun,Luxury,5120,1.25,4.5,245,"wifi, pool, ac, bamboo_architecture, stream_access, spa",0.9
+WW-UTK-211,Rishikesh Jonk Village Yoga & Sound Healing Stay,Pauri Garhwal,Rishikesh,Mid-range,2650,1.35,4.7,310,"wifi, ac, sound_healing_hall, rooftop_cafe, ganga_view",0.7
+WW-UTK-212,Vashishta Gufa Riverside Meditation Retreat,Tehri Garhwal,Rishikesh,Luxury,6390,1.45,4.8,225,"ac, private_river_beach, meditation_cave_walk, sattvic_fine_dining, spa",18.4
+WW-UTK-213,Haridwar BHEL Ranipur Executive Residency,Haridwar,Haridwar,Mid-range,2140,1.15,4.0,260,"wifi, ac, gym, business_lounge, restaurant, parking",6.5
+WW-UTK-214,Haridwar Daksh Prajapati Temple View Inn,Haridwar,Haridwar,Budget,940,1.30,3.9,380,"wifi, ac, geyser, pure_veg_restaurant, luggage_storage",3.8
+WW-UTK-215,Auli Parsari Village Ski & Snow Homestay,Chamoli,Auli,Budget,1360,1.55,4.4,240,"room_heater, geyser, ski_gear_storage, garhwali_meals, mountain_view",2.6
+WW-UTK-216,Karnaprayag Pindar Alaknanda Sangam Hotel,Chamoli,Karnaprayag,Mid-range,1980,1.35,4.1,295,"wifi, ac, river_confluence_view, parking, pure_veg_dining",0.3
+WW-UTK-217,Nandprayag Heritage Pilgrim Rest House,Chamoli,Nandprayag,Budget,1090,1.40,3.8,215,"geyser, river_view, pure_veg_meals, parking, 24hr_desk",0.4
+WW-UTK-218,Gairsain Bhararisain Valley View Residency,Chamoli,Gairsain,Mid-range,2240,1.25,4.2,132,"wifi, heater, valley_view, conference_room, restaurant, parking",1.8
+WW-UTK-219,Harsil Mukhwa Winter Abode Heritage Stay,Uttarkashi,Harsil,Mid-range,2890,1.50,4.6,184,"heater, bonfire, apple_orchard, temple_walk, mountain_view",1.4
+WW-UTK-220,Uttarkashi Nachiketa Tal Forest Eco Camp,Uttarkashi,Uttarkashi,Budget,1140,0.85,4.3,146,"bonfire, geyser, lake_trek, oak_forest_view, dining_hall",19.5
+WW-UTK-221,Barkot Naugaon Valley Apple Orchard Inn,Uttarkashi,Barkot,Mid-range,2410,1.45,4.3,205,"wifi, heater, orchard_walk, river_view, pure_veg_restaurant",5.4
+WW-UTK-222,Kharsali Yamunotri Winter Shrine Homestay,Uttarkashi,Yamunotri,Budget,1220,1.55,4.2,175,"geyser, heater, snow_peak_view, hot_meals, pony_desk",1.1
+WW-UTK-223,Almora Chitai Golu Devta Ridge Stay,Almora,Almora,Budget,1070,1.30,4.2,265,"wifi, geyser, temple_view, valley_balcony, parking",0.6
+WW-UTK-224,Ranikhet Jhula Devi Pine Crest Resort,Almora,Ranikhet,Luxury,5950,1.45,4.7,280,"wifi, fireplace, forest_view, spa, billiards, multi_cuisine_restaurant",1.4
+WW-UTK-225,Manila Dotiyal Himalayan View Heritage Lodge,Almora,Manila,Mid-range,2180,0.85,4.5,128,"heater, bonfire, trishul_view, kumaoni_thali, terrace, parking",0.9
+WW-UTK-226,Munsiyari Darkot Wool Craft Village Homestay,Pithoragarh,Munsiyari,Budget,1120,1.45,4.7,210,"geyser, heater, panchachuli_view, weaving_workshop, organic_meals",2.8
+WW-UTK-227,Askot Musk Deer Sanctuary Forest Lodge,Pithoragarh,Askot,Mid-range,2340,1.30,4.4,142,"heater, bonfire, wildlife_trail, valley_view, restaurant, parking",1.6
+WW-UTK-228,Pithoragarh Chandak Hilltop Mist Resort,Pithoragarh,Pithoragarh,Luxury,4820,1.35,4.6,195,"wifi, fireplace, valley_panorama, spa, bonfire, fine_dining",3.5
+WW-UTK-229,Kalimath Shakti Peeth Riverside Pilgrim Inn,Rudraprayag,Guptkashi,Budget,1150,1.50,4.1,230,"geyser, river_view, temple_access, pure_veg_dining, parking",5.2
+WW-UTK-230,Gaurikund Hot Spring Base Pilgrim Lodge,Rudraprayag,Gaurikund,Budget,1490,1.75,3.7,610,"geyser, room_heater, luggage_storage, pure_veg_meals, 24hr_checkin",0.2
+WW-UTK-231,Tilwara Mandakini Rafting & Riverside Camp,Rudraprayag,Rudraprayag,Mid-range,2290,0.85,4.3,185,"bonfire, river_beach, kayaking, dining_tent, parking",7.4
+WW-UTK-232,Corbett Jhirna Zone Safari Luxury Tents,Nainital,Ramnagar,Luxury,7150,1.45,4.8,310,"pool, ac, private_deck, jeep_safari_desk, bonfire, gourmet_dining",1.4
+WW-UTK-233,Corbett Garjiya Devi Temple River Resort,Nainital,Ramnagar,Mid-range,3190,1.40,4.4,395,"wifi, pool, ac, kosi_river_view, restaurant, parking",0.6
+WW-UTK-234,Jaspur Terai Heritage Mango Orchard Stay,Udham Singh Nagar,Jaspur,Mid-range,2080,1.15,4.2,148,"wifi, pool, ac, orchard_walk, banquet_lawn, restaurant",2.3
+WW-UTK-235,Sitarganj Nanaksagar Dam Birding Resort,Udham Singh Nagar,Sitarganj,Mid-range,2350,1.20,4.3,172,"wifi, ac, reservoir_view, migratory_bird_deck, restaurant, parking",1.9
+WW-UTK-236,Tehri Pipaldali Floating Marina Suites,Tehri Garhwal,New Tehri,Luxury,8340,1.55,4.8,290,"floating_villa, lake_view, jet_ski_access, heater, fine_dining, boat_shuttle",0.3
+WW-UTK-237,Kanatal Kaudia Forest Eco Glamping,Tehri Garhwal,Kanatal,Mid-range,2980,0.85,4.5,235,"bonfire, heated_tents, forest_view, nature_walk, cafe",1.7
+WW-UTK-238,Devprayag Alaknanda Bhagirathi Confluence Inn,Tehri Garhwal,Devprayag,Budget,1180,1.35,4.2,325,"wifi, ac, sangam_view, rooftop_terrace, pure_veg_dining",0.4
+WW-UTK-239,Lansdowne Gumkhal Oak & Cloud Boutique Villa,Pauri Garhwal,Lansdowne,Luxury,5680,1.45,4.7,215,"wifi, fireplace, valley_view, library, organic_dining, parking",4.6
+WW-UTK-240,Srinagar Garhwal Alaknanda Riverfront Hotel,Pauri Garhwal,Srinagar,Mid-range,2120,1.30,4.0,340,"wifi, ac, river_view, elevator, restaurant, parking",0.8
+WW-UTK-241,Dugadda Khoh River Valley Heritage Inn,Pauri Garhwal,Kotdwar,Budget,990,0.80,4.1,150,"wifi, ac, geyser, river_view, parking, restaurant",12.5
+WW-UTK-242,Pancheshwar Mahakali Angler's Riverside Camp,Champawat,Lohaghat,Mid-range,2740,1.30,4.6,135,"bonfire, mahseer_fishing, river_confluence_view, safari_tents, dining_hall",18.2
+WW-UTK-243,Champawat Kranteshwar Mahadev Hill Resort,Champawat,Champawat,Mid-range,2190,1.25,4.2,160,"wifi, heater, mountain_view, garden, restaurant, parking",1.4
+WW-UTK-244,Tanakpur Sharda Barrage Sunset Residency,Champawat,Tanakpur,Budget,1040,1.20,3.9,225,"wifi, ac, geyser, river_view, parking, pure_veg_restaurant",2.1
+WW-UTK-245,Kapkot Sarju Valley Trekker's Homestay,Bageshwar,Kapkot,Budget,950,1.35,4.4,145,"geyser, bonfire, valley_view, guide_service, kumaoni_meals",0.7
+WW-UTK-246,Vijaypur Himalayan Tea & Pine Ridge Lodge,Bageshwar,Kausani,Luxury,5340,1.40,4.7,190,"fireplace, nanda_devi_view, tea_estate_walk, spa, gourmet_dining",6.4
+WW-UTK-247,Gwaldam Pine & Snow Peak Heritage Bungalow,Chamoli,Gwaldam,Mid-range,2560,1.35,4.5,178,"wifi, heater, trishul_view, orchard_garden, bonfire, parking",0.8
+WW-UTK-248,Badrinath Vasudhara Falls Trail Pilgrim Camp,Chamoli,Badrinath,Budget,1390,1.60,4.1,260,"room_heater, geyser, mountain_view, pure_veg_meals, medical_aid",3.5
+WW-UTK-249,Mussoorie Benog Wildlife Sanctuary Eco Lodge,Dehradun,Mussoorie,Luxury,6450,1.50,4.7,210,"fireplace, birding_deck, forest_view, organic_dining, heater, parking",4.8
+WW-UTK-250,Nainital Sattal Kayaking & Pinewood Chalets,Nainital,Sattal,Mid-range,3150,0.85,4.6,275,"wifi, heater, lake_access, kayaking, bonfire, cafe, parking",0.5
+WW-UTK-251,Nainital Hanumangarhi Sunset View Villa,Nainital,Nainital,Luxury,6890,1.55,4.7,285,"wifi, fireplace, sunset_view, private_balcony, fine_dining, valet_parking",2.1
+WW-UTK-252,Bhimtal Hidimba Parvat Nature Retreat,Nainital,Bhimtal,Mid-range,2540,1.35,4.4,210,"wifi, heater, forest_trail, valley_view, bonfire, parking",1.8
+WW-UTK-253,Mukteshwar Sargakhet Himalayan Stone Stay,Nainital,Mukteshwar,Budget,1340,0.85,4.5,195,"wifi, geyser, orchard_walk, snow_peak_view, home_cooked_meals",3.1
+WW-UTK-254,Ramgarh Tagore Top Heritage Bungalow,Nainital,Ramgarh,Luxury,7450,1.50,4.8,240,"fireplace, library, colonial_architecture, himalayan_panorama, gourmet_dining",1.2
+WW-UTK-255,Naukuchiatal Kamal Tal Lotus Homestay,Nainital,Naukuchiatal,Budget,1120,1.25,4.2,165,"wifi, geyser, lake_view, garden, parking",0.6
+WW-UTK-256,Mussoorie Nag Tibba Base Camp Cabins,Dehradun,Mussoorie,Mid-range,2490,1.45,4.6,230,"bonfire, heater, trek_guide, mountain_view, dining_hall",14.5
+WW-UTK-257,Landour Jabarkhet Nature Reserve Lodge,Dehradun,Mussoorie,Luxury,8750,1.60,4.9,275,"fireplace, guided_nature_walks, forest_view, organic_cafe, heater, parking",2.4
+WW-UTK-258,Mussoorie Bhadraj Temple Ridge Eco Camp,Dehradun,Mussoorie,Budget,1290,0.80,4.3,180,"bonfire, geyser, valley_view, trekking_trail, cafe",9.2
+WW-UTK-259,Dehradun Tapkeshwar Temple Riverside Inn,Dehradun,Dehradun,Budget,960,1.20,3.9,345,"wifi, ac, geyser, river_view, pure_veg_restaurant, parking",0.5
+WW-UTK-260,Dehradun Guchhupani Sal Forest Luxury Resort,Dehradun,Dehradun,Luxury,6180,1.30,4.6,310,"wifi, pool, ac, forest_view, spa, multi_cuisine_restaurant, valet_parking",1.3
+WW-UTK-261,Rishikesh Patna Waterfall Mist Eco Stay,Pauri Garhwal,Rishikesh,Budget,1150,0.85,4.3,290,"wifi, geyser, waterfall_trek, rooftop_cafe, yoga_space",4.2
+WW-UTK-262,Rishikesh Rishikund Heritage Pilgrim Hotel,Dehradun,Rishikesh,Mid-range,2180,1.40,4.1,415,"wifi, ac, ghat_access, pure_veg_dining, elevator, travel_desk",0.4
+WW-UTK-263,Rishikesh Marine Drive Ganga Beach Resort,Tehri Garhwal,Rishikesh,Luxury,7240,1.50,4.8,365,"infinity_pool, ac, private_beach, bonfire, rafting_desk, fine_dining",11.8
+WW-UTK-264,Haridwar Maya Devi Temple Heritage Haveli,Haridwar,Haridwar,Mid-range,2690,1.45,4.3,330,"wifi, ac, heritage_courtyard, pure_veg_dining, luggage_storage",0.3
+WW-UTK-265,Haridwar Neel Dhara Bird Sanctuary Lodge,Haridwar,Haridwar,Luxury,5490,1.35,4.6,220,"wifi, pool, ac, river_view, bird_watching_deck, ayurveda_spa, parking",3.9
+WW-UTK-266,Auli Chenab Lake Alpine Meadow Camp,Chamoli,Auli,Mid-range,2890,1.55,4.5,190,"bonfire, heated_tents, snow_view, trek_guide, dining_tent",3.4
+WW-UTK-267,Joshimath Narsingh Temple Pilgrim Inn,Chamoli,Joshimath,Budget,1180,1.45,4.0,375,"wifi, geyser, heater, temple_view, pure_veg_restaurant",0.3
+WW-UTK-268,Badrinath Charanpaduka Glacier View Lodge,Chamoli,Badrinath,Mid-range,3150,1.65,4.3,295,"room_heater, oxygen_support, glacier_view, pure_veg_buffet, medical_aid",1.6
+WW-UTK-269,Mandal Valley Anusuya Devi Forest Homestay,Chamoli,Gopeshwar,Budget,990,0.85,4.5,155,"geyser, bonfire, forest_view, trek_guide, garhwali_meals",8.2
+WW-UTK-270,Harsil Gartang Gali Skywalk Heritage Stay,Uttarkashi,Harsil,Mid-range,3120,1.50,4.6,215,"heater, bonfire, river_gorge_view, apple_orchard, cafe, parking",4.8
+WW-UTK-271,Uttarkashi Dodital Lake Trekker's Base Lodge,Uttarkashi,Uttarkashi,Budget,1080,1.40,4.4,185,"bonfire, geyser, forest_trail, guide_service, home_cooked_meals",14.2
+WW-UTK-272,Gangotri Tapovan Glacier Expedition Camp,Uttarkashi,Gangotri,Mid-range,3390,1.65,4.5,160,"heated_tents, oxygen_cylinder, shivling_peak_view, porter_desk, hot_meals",16.5
+WW-UTK-273,Purola Kamal River Valley Agro Stay,Uttarkashi,Purola,Budget,940,0.80,4.2,125,"wifi, geyser, organic_farm, river_view, parking",1.1
+WW-UTK-274,Almora Lakhudiyar Rock Art Heritage Inn,Almora,Almora,Mid-range,2140,1.30,4.3,168,"wifi, heater, river_view, cultural_tours, restaurant, parking",12.4
+WW-UTK-275,Binsar Gananath Temple Oak Forest Lodge,Almora,Binsar,Budget,1280,0.85,4.4,152,"geyser, bonfire, oak_forest_view, pure_veg_dining, trekking_trail",5.6
+WW-UTK-276,Ranikhet Bhalu Dam Pine & Lake Resort,Almora,Ranikhet,Luxury,5790,1.45,4.7,245,"wifi, fireplace, lake_view, forest_walk, spa, fine_dining, parking",3.2
+WW-UTK-277,Munsiyari Thamri Kund Mist Eco Cottages,Pithoragarh,Munsiyari,Mid-range,2640,1.45,4.6,198,"heater, bonfire, lake_trek, panchachuli_view, dining_hall",2.5
+WW-UTK-278,Pithoragarh Kapileshwar Mahadev Cave Inn,Pithoragarh,Pithoragarh,Budget,1020,1.25,4.0,210,"wifi, geyser, valley_view, pure_veg_restaurant, parking",2.2
+WW-UTK-279,Narayan Ashram Borderland Spiritual Stay,Pithoragarh,Dharchula,Budget,1150,1.40,4.5,140,"geyser, heater, mountain_view, library, sattvic_meals",14.8
+WW-UTK-280,Guptkashi Vishwanath Temple Heritage Villa,Rudraprayag,Guptkashi,Luxury,6120,1.65,4.7,235,"heater, fireplace, chaukhamba_view, helipad_transfer, pure_veg_fine_dining",0.5
+WW-UTK-281,Chopta Baniyakund Rhododendron Glamping,Rudraprayag,Chopta,Mid-range,2780,1.55,4.6,260,"bonfire, heated_swiss_tents, forest_view, trek_guide, dining_tent",2.8
+WW-UTK-282,Koteshwar Mahadev Alaknanda Cave Lodge,Rudraprayag,Rudraprayag,Budget,1060,1.35,4.1,195,"wifi, geyser, river_view, temple_access, parking",3.1
+WW-UTK-283,Corbett Durga Devi Zone Riverfront Camp,Nainital,Ramnagar,Mid-range,3140,0.85,4.5,245,"bonfire, ac, mandal_river_view, birding_guide, buffet_dining",2.2
+WW-UTK-284,Corbett Pawalgarh Conservation Heritage Lodge,Nainital,Ramnagar,Luxury,7690,1.50,4.8,215,"pool, ac, butterfly_trail, naturalist_desk, bonfire, gourmet_dining",11.4
+WW-UTK-285,Kichha Terai Sugarcane Estate Farmhouse,Udham Singh Nagar,Kichha,Mid-range,2150,1.15,4.2,140,"wifi, pool, ac, farm_tour, banquet_lawn, restaurant, parking",2.6
+WW-UTK-286,Gadarpur Haripura Reservoir Sunset Inn,Udham Singh Nagar,Gadarpur,Budget,1090,1.15,3.9,175,"wifi, ac, geyser, lake_view, parking, restaurant",3.4
+WW-UTK-287,Tehri Chamba Sem Mukhem Nagraja Ridge Camp,Tehri Garhwal,New Tehri,Mid-range,2490,1.45,4.5,180,"bonfire, heater, himalayan_panorama, temple_trek, dining_hall",15.6
+WW-UTK-288,Tehri Dobata Lakeview Adventure Suites,Tehri Garhwal,New Tehri,Luxury,6950,1.50,4.7,265,"wifi, lake_view, kayaking_access, heater, rooftop_restaurant, parking",1.1
+WW-UTK-289,Ghansali Bhilangana River Valley Stay,Tehri Garhwal,Ghansali,Budget,980,0.80,4.0,135,"wifi, geyser, river_view, parking, pure_veg_restaurant",0.8
+WW-UTK-290,Lansdowne St. John Church Oak Heritage Stay,Pauri Garhwal,Lansdowne,Mid-range,2890,1.40,4.5,270,"wifi, heater, colonial_veranda, forest_view, cafe, parking",0.5
+WW-UTK-291,Pauri Kyunkaleshwar Mahadev Hilltop Resort,Pauri Garhwal,Pauri,Luxury,5140,1.35,4.6,175,"wifi, fireplace, snow_peak_view, garden, multi_cuisine_restaurant, parking",1.2
+WW-UTK-292,Satpuli Nayar River Angling & Eco Lodge,Pauri Garhwal,Satpuli,Budget,1140,0.85,4.3,160,"bonfire, geyser, river_fishing, valley_view, home_cooked_meals",0.9
+WW-UTK-293,Champawat Ek Hathiya Naula Heritage Stay,Champawat,Champawat,Mid-range,2080,1.25,4.2,145,"wifi, heater, stone_architecture, garden, restaurant, parking",3.8
+WW-UTK-294,Lohaghat Vanasur Fort Hilltop Eco Cottages,Champawat,Lohaghat,Budget,1190,1.30,4.4,155,"geyser, bonfire, mountain_view, trekking_trail, kumaoni_food",5.2
+WW-UTK-295,Tanakpur Boom Sharda River Rafting Camp,Champawat,Tanakpur,Mid-range,2340,1.35,4.3,210,"bonfire, ac, river_rafting, beach_volleyball, dining_tent",6.5
+WW-UTK-296,Bageshwar Sunderdhunga Glacier Base Homestay,Bageshwar,Kapkot,Budget,990,1.40,4.5,140,"geyser, bonfire, valley_view, trek_guide, organic_meals",6.8
+WW-UTK-297,Kausani Pinnath Temple Ridge Pine Lodge,Bageshwar,Kausani,Mid-range,2580,1.35,4.4,185,"wifi, heater, trishul_view, forest_walk, cafe, parking",4.1
+WW-UTK-298,Mussoorie Kempty Creek Luxury Waterfall Villa,Dehradun,Mussoorie,Luxury,7920,1.55,4.8,255,"wifi, private_plunge_pool, fireplace, waterfall_view, butler_service, heater",1.1
+WW-UTK-299,Nainital Bhimtal Butterfly & Oak Treehouse,Nainital,Bhimtal,Luxury,6540,1.45,4.8,230,"treehouse_deck, fireplace, forest_view, stargazing_telescope, gourmet_dining",2.3
+WW-UTK-300,Rishikesh Byasi Cliffside Infinity Glamping,Tehri Garhwal,Rishikesh,Luxury,7680,1.50,4.8,295,"infinity_pool, ac, ganga_gorge_view, bonfire, spa, organic_fine_dining",22.5
+WW-UTK-301,Nainital Dorothy's Seat Heritage Cottage,Nainital,Nainital,Mid-range,2970,1.50,4.5,264,"wifi, heater, valley_view, terrace, cafe, parking",1.3
+WW-UTK-302,Bhimtal Karkotak Nag Temple Ridge Inn,Nainital,Bhimtal,Budget,1160,0.85,4.2,178,"wifi, geyser, hill_view, home_cooked_meals, parking",2.1
+WW-UTK-303,Mukteshwar Sitla Colonial Orchard Estate,Nainital,Mukteshwar,Luxury,7120,1.55,4.8,245,"fireplace, apple_orchard, nanda_devi_view, library, gourmet_dining, heater",1.7
+WW-UTK-304,Sattal Subhash Dhara Forest Eco Camp,Nainital,Sattal,Mid-range,2490,0.80,4.5,212,"bonfire, heater, bird_watching, lake_access, dining_tent",1.4
+WW-UTK-305,Corbett Amgarhi Riverside Safari Villas,Nainital,Ramnagar,Luxury,7840,1.45,4.8,320,"wifi, private_pool, ac, kosi_river_view, jeep_safari_desk, bonfire, spa",2.9
+WW-UTK-306,Landour Kellogg Church Pine Residency,Dehradun,Mussoorie,Mid-range,3340,1.55,4.6,295,"wifi, heater, mountain_view, library, cafe, balcony",0.5
+WW-UTK-307,Mussoorie Mossy Falls Creek Boutique Stay,Dehradun,Mussoorie,Budget,1380,0.85,4.1,230,"wifi, geyser, stream_view, garden, parking",2.6
+WW-UTK-308,Chakrata Chilmiri Neck Sunset Glamping,Dehradun,Chakrata,Luxury,5490,1.50,4.7,185,"heated_swiss_tents, bonfire, himalayan_panorama, telescope_deck, dining_hall",3.1
+WW-UTK-309,Dehradun Maldevta Song River Eco Resort,Dehradun,Dehradun,Mid-range,2420,1.25,4.3,310,"wifi, pool, ac, river_access, bonfire, restaurant, parking",1.4
+WW-UTK-310,Dehradun Lacchiwala Sal Forest Budget Lodge,Dehradun,Dehradun,Budget,950,1.15,3.8,275,"wifi, ac, geyser, picnic_park_access, parking, restaurant",0.8
+WW-UTK-311,Rishikesh Neer Garh Waterfall Jungle Camp,Tehri Garhwal,Rishikesh,Budget,1090,0.80,4.3,410,"bonfire, geyser, waterfall_trek, rooftop_cafe, yoga_space",2.9
+WW-UTK-312,Rishikesh Kunjapuri Sunrise Ridge Retreat,Tehri Garhwal,Rishikesh,Luxury,6580,1.50,4.8,230,"infinity_pool, heater, himalayan_view, meditation_deck, organic_dining",14.2
+WW-UTK-313,Rishikesh Geeta Bhawan Ghat Pilgrim Suites,Pauri Garhwal,Rishikesh,Mid-range,2290,1.40,4.2,485,"wifi, ac, ganga_view, pure_veg_dining, elevator, luggage_storage",0.3
+WW-UTK-314,Haridwar Bilkeshwar Mahadev Forest Inn,Haridwar,Haridwar,Budget,920,1.25,3.9,315,"wifi, ac, geyser, hill_view, pure_veg_restaurant, parking",1.5
+WW-UTK-315,Haridwar Pawan Dham Glass Temple Residency,Haridwar,Haridwar,Mid-range,2460,1.35,4.2,360,"wifi, ac, elevator, pure_veg_buffet, travel_desk, parking",2.8
+WW-UTK-316,Auli Kwani Bugyal High Altitude Eco Pods,Chamoli,Auli,Luxury,7950,1.65,4.8,210,"central_heating, snow_peak_view, ski_equipment_rental, bonfire, dining_hall",2.2
+WW-UTK-317,Joshimath Kalpavriksha Heritage Pilgrim Inn,Chamoli,Joshimath,Budget,1240,1.45,4.1,340,"wifi, geyser, heater, temple_walk, pure_veg_dining",0.5
+WW-UTK-318,Badrinath Tapt Kund Thermal View Residency,Chamoli,Badrinath,Mid-range,3380,1.70,4.2,450,"room_heater, oxygen_support, temple_view, pure_veg_meals, medical_desk",0.2
+WW-UTK-319,Chamoli Gopeshwar Sagar Tal Nature Homestay,Chamoli,Gopeshwar,Budget,980,0.85,4.4,145,"geyser, bonfire, lake_view, garhwali_cuisine, parking",4.5
+WW-UTK-320,Harsil Lama Top Pine & River Boutique Chalet,Uttarkashi,Harsil,Luxury,6240,1.55,4.8,195,"fireplace, bhagirathi_view, apple_orchard, bonfire, gourmet_dining, heater",1.1
+WW-UTK-321,Uttarkashi Kashi Vishwanath Ghat Budget Stay,Uttarkashi,Uttarkashi,Budget,1020,1.35,4.0,320,"wifi, geyser, river_view, pure_veg_restaurant, parking",0.3
+WW-UTK-322,Sankri Juda Ka Talab Alpine Trek Camp,Uttarkashi,Sankri,Mid-range,2350,1.50,4.6,245,"bonfire, heated_tents, pine_forest_view, trek_guide, dining_tent",4.2
+WW-UTK-323,Bhatwari Bhagirathi Gorge Riverside Lodge,Uttarkashi,Bhatwari,Mid-range,2180,0.85,4.3,160,"wifi, heater, river_gorge_view, parking, pure_veg_dining",1.5
+WW-UTK-324,Almora Simtola Eco Park Pine View Villa,Almora,Almora,Luxury,5420,1.45,4.7,215,"wifi, fireplace, himalayan_view, garden_terrace, organic_dining, parking",1.9
+WW-UTK-325,Binsar Dhaulchina Oak & Rhododendron Stay,Almora,Binsar,Mid-range,2680,1.35,4.5,180,"heater, bonfire, bird_watching, valley_view, kumaoni_thali, parking",3.7
+WW-UTK-326,Ranikhet Mankameshwar Temple Heritage Inn,Almora,Ranikhet,Budget,1190,1.30,4.1,265,"wifi, geyser, mountain_view, balcony, restaurant",0.7
+WW-UTK-327,Munsiyari Nanda Devi Temple Ridge Cottages,Pithoragarh,Munsiyari,Luxury,5690,1.50,4.8,240,"heater, panchachuli_view, bonfire, telescope_deck, restaurant, parking",1.6
+WW-UTK-328,Pithoragarh Dhwaj Temple Hilltop Eco Stay,Pithoragarh,Pithoragarh,Budget,1040,0.85,4.3,155,"geyser, bonfire, valley_panorama, trekking_trail, home_cooked_meals",8.4
+WW-UTK-329,Joljibi Kali Gori Confluence Heritage Inn,Pithoragarh,Dharchula,Mid-range,1950,1.30,4.1,140,"wifi, geyser, river_confluence_view, permit_desk, restaurant, parking",11.2
+WW-UTK-330,Guptkashi Narayankoti Temple Heritage Lodge,Rudraprayag,Guptkashi,Mid-range,2640,1.60,4.4,275,"wifi, heater, mountain_view, pure_veg_dining, helipad_shuttle, parking",2.3
+WW-UTK-331,Chopta Deoriatal Chandrashila Ridge Camp,Rudraprayag,Chopta,Budget,1320,1.55,4.6,340,"bonfire, geyser, chaukhamba_view, trek_guide, dining_hall",1.9
+WW-UTK-332,Agastyamuni Bhiri Banswara Riverside Resort,Rudraprayag,Augustmuni,Luxury,5180,1.45,4.6,190,"wifi, pool, ac, mandakini_river_view, bonfire, pure_veg_fine_dining",4.8
+WW-UTK-333,Corbett Bijrani Amgadi Creek Jungle Camp,Nainital,Ramnagar,Mid-range,2980,0.85,4.5,260,"bonfire, ac, forest_trail, wildlife_library, buffet_dining, parking",1.7
+WW-UTK-334,Corbett Mohan Kosi Gorge Luxury Safari Lodge,Almora,Ramnagar,Luxury,8290,1.50,4.9,275,"private_plunge_pool, ac, river_gorge_view, naturalist_walks, spa, fine_dining",14.6
+WW-UTK-335,Pantnagar Dineshpur Terai Agro Resort,Udham Singh Nagar,Pantnagar,Mid-range,2120,1.15,4.1,165,"wifi, pool, ac, farm_experience, restaurant, airport_shuttle",4.5
+WW-UTK-336,Rudrapur Atariya Temple Transit Budget Hotel,Udham Singh Nagar,Rudrapur,Budget,990,1.15,3.8,310,"wifi, ac, geyser, 24hr_checkin, restaurant, parking",1.9
+WW-UTK-337,Tehri Koti Colony Floating Yacht Suites,Tehri Garhwal,New Tehri,Luxury,8650,1.55,4.8,245,"floating_deck, lake_view, water_sports_access, heater, fine_dining, boat_transfer",0.4
+WW-UTK-338,Kanatal Dhanaulti Eco Apple Orchard Stay,Tehri Garhwal,Kanatal,Mid-range,2740,0.85,4.5,215,"heater, bonfire, orchard_walk, himalayan_view, cafe, parking",2.1
+WW-UTK-339,Narendranagar Kunjapuri Foothill Pilgrim Inn,Tehri Garhwal,Narendranagar,Budget,1140,1.30,4.1,185,"wifi, ac, geyser, valley_view, pure_veg_restaurant, parking",1.8
+WW-UTK-340,Lansdowne Hawaghar Sunset Point Heritage Villa,Pauri Garhwal,Lansdowne,Luxury,5890,1.45,4.7,235,"wifi, fireplace, sunset_view, oak_forest_trail, gourmet_dining, parking",0.9
+WW-UTK-341,Lansdowne Kalagarh Tiger Reserve Buffer Camp,Pauri Garhwal,Lansdowne,Mid-range,2650,0.85,4.4,175,"bonfire, ac, jungle_safari_desk, river_view, dining_hall, parking",16.4
+WW-UTK-342,Kotdwar Kanvashram Malini River Eco Lodge,Pauri Garhwal,Kotdwar,Budget,1080,1.20,4.2,210,"wifi, ac, geyser, forest_view, pure_veg_meals, parking",9.5
+WW-UTK-343,Champawat Baleshwar Temple Heritage Residency,Champawat,Champawat,Mid-range,2140,1.25,4.2,165,"wifi, heater, temple_view, stone_courtyard, restaurant, parking",0.4
+WW-UTK-344,Lohaghat Chaumu Devta Pine Crest Homestay,Champawat,Lohaghat,Budget,960,0.80,4.4,130,"geyser, bonfire, mountain_view, kumaoni_food, parking",3.6
+WW-UTK-345,Tanakpur Sharda Ghat Pilgrim Comfort Inn,Champawat,Tanakpur,Budget,1020,1.35,3.9,290,"wifi, ac, geyser, pure_veg_dining, 24hr_desk, parking",0.8
+WW-UTK-346,Bageshwar Shikhar Bhanar Alpine Ridge Camp,Bageshwar,Kapkot,Mid-range,2390,1.40,4.6,150,"bonfire, heater, himalayan_panorama, trek_guide, dining_tent",8.2
+WW-UTK-347,Kausani Sumitranandan Pant Museum View Inn,Bageshwar,Kausani,Budget,1180,1.30,4.2,240,"wifi, geyser, trishul_view, balcony, pure_veg_dining",0.6
+WW-UTK-348,Mussoorie Camel's Back Hawa Mahal Heritage Stay,Dehradun,Mussoorie,Luxury,7480,1.60,4.8,310,"wifi, fireplace, colonial_veranda, himalayan_view, spa, valet_parking",0.7
+WW-UTK-349,Nainital Tiffin Top Dorothy Ridge Eco Cottages,Nainital,Nainital,Mid-range,2890,0.85,4.5,225,"wifi, heater, forest_view, bonfire, cafe, parking",1.6
+WW-UTK-350,Rishikesh Lakshman Jhula Tapovan Rooftop Hostel,Tehri Garhwal,Rishikesh,Budget,890,1.35,4.4,695,"wifi, ac, rooftop_yoga_deck, cafe, locker, coworking_space",0.3
+WW-UTK-351,Nainital Lover's Point Cliffside Boutique Stay,Nainital,Nainital,Luxury,7180,1.55,4.8,265,"wifi, fireplace, valley_panorama, private_terrace, fine_dining, valet_parking",1.8
+WW-UTK-352,Bhimtal Victoria Dam Lakeside Cottages,Nainital,Bhimtal,Mid-range,2620,1.40,4.3,290,"wifi, heater, lake_view, garden, boat_booking, parking",0.6
+WW-UTK-353,Mukteshwar Kapileshwar Valley Apple Homestay,Nainital,Mukteshwar,Budget,1280,0.85,4.5,175,"wifi, geyser, orchard_walk, mountain_view, home_cooked_meals",3.4
+WW-UTK-354,Naukuchiatal Jungliagaon Birding & Eco Lodge,Nainital,Naukuchiatal,Mid-range,2840,1.35,4.6,210,"bonfire, heater, guided_birding, forest_view, organic_cafe, parking",2.9
+WW-UTK-355,Corbett Teda Village Kosi Riverside Resort,Nainital,Ramnagar,Luxury,7590,1.45,4.8,335,"wifi, pool, ac, river_access, jungle_safari_desk, bonfire, spa",3.2
+WW-UTK-356,Mussoorie Lal Tibba Depot Ridge Heritage Inn,Dehradun,Mussoorie,Luxury,8320,1.60,4.9,280,"wifi, fireplace, snow_peak_view, library, gourmet_dining, heater",0.5
+WW-UTK-357,Mussoorie Bhatta Village Stream Side Camp,Dehradun,Mussoorie,Budget,1190,0.80,4.1,215,"bonfire, geyser, stream_view, adventure_desk, parking",2.3
+WW-UTK-358,Mussoorie Spring Road Pine & Mist Suites,Dehradun,Mussoorie,Mid-range,2940,1.50,4.3,410,"wifi, heater, valley_view, restaurant, elevator, parking",0.6
+WW-UTK-359,Chakrata Kimona Falls Cedar Forest Cabins,Dehradun,Chakrata,Mid-range,2560,1.40,4.6,170,"bonfire, heater, waterfall_trek, mountain_view, dining_hall",5.4
+WW-UTK-360,Dehradun Sahastradhara Ropeway Hilltop Resort,Dehradun,Dehradun,Luxury,5840,1.30,4.6,295,"wifi, pool, ac, valley_view, spa, multi_cuisine_restaurant, valet_parking",0.7
+WW-UTK-361,Rishikesh Brahmapuri Ganga Rafting Camp,Tehri Garhwal,Rishikesh,Budget,1140,0.85,4.2,465,"bonfire, geyser, river_beach_access, rafting_desk, dining_tent",3.8
+WW-UTK-362,RishikeshParmarth Niketan Ghat Yoga Residency,Pauri Garhwal,Rishikesh,Mid-range,2480,1.45,4.5,510,"wifi, ac, ganga_view, yoga_shala, pure_veg_buffet, luggage_storage",0.2
+WW-UTK-363,Rishikesh Singthali Himalayan Cliff Villas,Tehri Garhwal,Rishikesh,Luxury,7890,1.50,4.8,240,"infinity_pool, ac, ganga_gorge_view, ayurveda_spa, bonfire, fine_dining",19.6
+WW-UTK-364,Haridwar Kushavarta Ghat Heritage Pilgrim Stay,Haridwar,Haridwar,Budget,990,1.35,4.0,420,"wifi, ac, geyser, ghat_access, pure_veg_restaurant",0.2
+WW-UTK-365,Haridwar Shivalik Foothill Wellness & Spa Resort,Haridwar,Haridwar,Luxury,5690,1.30,4.6,260,"wifi, pool, ac, forest_view, holistic_spa, pure_veg_fine_dining, parking",4.8
+WW-UTK-366,Auli Tali Lake Alpine Snow Cottages,Chamoli,Auli,Luxury,8240,1.65,4.8,230,"central_heating, ski_in_out, lake_view, bonfire, restaurant, spa",0.9
+WW-UTK-367,Joshimath Marwari Hot Spring View Inn,Chamoli,Joshimath,Mid-range,2390,1.45,4.2,285,"wifi, heater, mountain_view, travel_desk, pure_veg_dining, parking",1.4
+WW-UTK-368,Badrinath Neelkanth Peak View Pilgrim Lodge,Chamoli,Badrinath,Budget,1450,1.65,4.1,515,"room_heater, geyser, peak_view, pure_veg_meals, oxygen_support",0.5
+WW-UTK-369,Pokhari Nagnath Valley Eco Homestay,Chamoli,Pokhari,Budget,940,0.80,4.4,135,"geyser, bonfire, valley_view, organic_garhwali_food, parking",1.2
+WW-UTK-370,Harsil Jaspur Village Apple & Cedar Villa,Uttarkashi,Harsil,Luxury,6080,1.55,4.7,185,"fireplace, river_view, apple_orchard, bonfire, gourmet_dining, heater",2.1
+WW-UTK-371,Uttarkashi Joshiyara Bhagirathi Riverfront Hotel,Uttarkashi,Uttarkashi,Mid-range,2150,1.35,4.2,270,"wifi, heater, river_view, restaurant, parking",1.3
+WW-UTK-372,Sankri Phulara Ridge Trekker's Base Camp,Uttarkashi,Sankri,Budget,1240,1.50,4.6,225,"bonfire, solar_geyser, mountain_view, guide_service, hot_meals",0.9
+WW-UTK-373,Dunda Tehri Backwater Pine Ridge Inn,Uttarkashi,Dunda,Budget,980,0.85,4.0,145,"wifi, geyser, river_view, parking, pure_veg_restaurant",14.8
+WW-UTK-374,Almora Kasar Devi Crank's Ridge Artist Loft,Almora,Almora,Mid-range,2790,1.40,4.7,315,"wifi, heater, himalayan_panorama, art_library, organic_cafe, terrace",0.6
+WW-UTK-375,Binsar Ayarpani Deodar Forest Eco Resort,Almora,Binsar,Luxury,6640,1.50,4.8,235,"fireplace, forest_view, guided_birding, stargazing_deck, gourmet_dining",2.1
+WW-UTK-376,Ranikhet Upat Kalika Golf View Cottages,Almora,Ranikhet,Mid-range,2950,1.35,4.4,220,"wifi, heater, pine_forest_view, bonfire, restaurant, parking",2.4
+WW-UTK-377,Munsiyari Balanti Potato Farm Snow View Stay,Pithoragarh,Munsiyari,Mid-range,2540,1.45,4.6,210,"heater, bonfire, panchachuli_view, farm_walk, dining_hall, parking",2.9
+WW-UTK-378,Pithoragarh Thal Kedar Oak Forest Homestay,Pithoragarh,Pithoragarh,Budget,1060,0.85,4.4,148,"geyser, bonfire, mountain_view, trekking_trail, kumaoni_thali",12.6
+WW-UTK-379,Tawaghat Dhauliganga Borderland Transit Lodge,Pithoragarh,Dharchula,Budget,1120,1.35,4.0,195,"geyser, river_confluence_view, permit_assistance, pure_veg_dining",16.4
+WW-UTK-380,Guptkashi Kashi Vishwanath Valley Boutique Stay,Rudraprayag,Guptkashi,Luxury,6340,1.65,4.7,250,"heater, fireplace, chaukhamba_view, helipad_shuttle, pure_veg_fine_dining",0.8
+WW-UTK-381,Chopta Duggalbitta Bugyal Meadows Camp,Rudraprayag,Chopta,Mid-range,2690,1.55,4.6,285,"bonfire, heated_tents, himalayan_view, trek_guide, dining_tent",3.5
+WW-UTK-382,Ratura Alaknanda Riverside Angler's Inn,Rudraprayag,Rudraprayag,Budget,1030,0.85,4.2,160,"wifi, geyser, river_access, bonfire, home_cooked_meals",5.8
+WW-UTK-383,Corbett Sawaldeh Elephant Corridor Eco Lodge,Nainital,Ramnagar,Mid-range,3180,1.40,4.5,275,"wifi, pool, ac, forest_view, jeep_safari_desk, bonfire, restaurant",3.4
+WW-UTK-384,Corbett Kumeria Kosi Gorge Heritage Resort,Nainital,Ramnagar,Luxury,7940,1.50,4.8,245,"private_plunge_pool, ac, river_gorge_view, naturalist_walks, spa, fine_dining",12.8
+WW-UTK-385,Bajpur Kesriwala Terai Orchard Farmhouse,Udham Singh Nagar,Bazpur,Mid-range,2190,1.15,4.2,155,"wifi, pool, ac, orchard_walk, banquet_lawn, restaurant, parking",3.5
+WW-UTK-386,Rudrapur Indira Chowk Corporate Transit Inn,Udham Singh Nagar,Rudrapur,Budget,1080,1.15,3.9,340,"wifi, ac, geyser, elevator, 24hr_checkin, restaurant",0.6
+WW-UTK-387,Tehri Madannegi Lakeview Boutique Chalets,Tehri Garhwal,New Tehri,Luxury,7120,1.50,4.7,230,"wifi, lake_view, infinity_deck, heater, multi_cuisine_restaurant, parking",2.4
+WW-UTK-388,Kanatal Kodiyal Forest Eco Glamping Tents,Tehri Garhwal,Kanatal,Mid-range,2860,0.85,4.5,220,"bonfire, heated_swiss_tents, forest_view, zip_lining, cafe",2.8
+WW-UTK-389,Kirtinagar Alaknanda Bridge Pilgrim Comfort Inn,Tehri Garhwal,Kirtinagar,Budget,960,1.25,4.0,195,"wifi, ac, geyser, river_view, pure_veg_restaurant, parking",1.2
+WW-UTK-390,Lansdowne Kaleshwar Mahadev Pine Ridge Villa,Pauri Garhwal,Lansdowne,Luxury,5540,1.45,4.7,210,"wifi, fireplace, oak_forest_view, colonial_veranda, gourmet_dining, parking",1.1
+WW-UTK-391,Lansdowne Deriyakhal Sunset Valley Cottages,Pauri Garhwal,Lansdowne,Mid-range,2590,0.85,4.4,195,"wifi, heater, sunset_view, bonfire, restaurant, parking",2.5
+WW-UTK-392,Dogadda Fatehpur Sal Forest Eco Homestay,Pauri Garhwal,Kotdwar,Budget,1040,1.20,4.3,145,"wifi, ac, geyser, forest_trail, home_cooked_meals, parking",14.2
+WW-UTK-393,Champawat Kranteshwar Ridge Pine Eco Lodge,Champawat,Champawat,Mid-range,2240,1.25,4.3,155,"wifi, heater, mountain_view, bonfire, restaurant, parking",2.1
+WW-UTK-394,Lohaghat Gumdesh Valley Heritage Stone Stay,Champawat,Lohaghat,Budget,980,0.80,4.4,135,"geyser, bonfire, valley_view, kumaoni_food, parking",6.4
+WW-UTK-395,Tanakpur Purnagiri Foothill Transit Residency,Champawat,Tanakpur,Budget,1050,1.40,3.9,310,"wifi, ac, geyser, pure_veg_dining, luggage_storage, parking",2.5
+WW-UTK-396,Bageshwar Kafni Glacier Base Trekker's Lodge,Bageshwar,Kapkot,Budget,1090,1.40,4.5,145,"bonfire, solar_geyser, valley_view, trek_guide, kumaoni_meals",9.5
+WW-UTK-397,Kausani Bajinath Tea Garden Boutique Resort,Bageshwar,Kausani,Luxury,5490,1.40,4.7,210,"fireplace, trishul_peak_view, tea_tasting, spa, gourmet_dining, parking",3.2
+WW-UTK-398,Mussoorie Vincent Hill Himalayan Vista Suites,Dehradun,Mussoorie,Luxury,7690,1.55,4.8,270,"wifi, fireplace, panoramic_view, private_balcony, fine_dining, heater",1.4
+WW-UTK-399,Nainital Pangot Cheena Peak Forest Eco Stay,Nainital,Pangot,Mid-range,2740,0.85,4.6,195,"bonfire, heater, bird_watching, mountain_view, organic_cafe, parking",1.9
+WW-UTK-400,Rishikesh Phool Chatti Ganga Creek Yoga Villas,Pauri Garhwal,Rishikesh,Luxury,6890,1.45,4.8,255,"infinity_pool, ac, river_access, yoga_pavilion, ayurveda_spa, sattvic_dining",6.8
+WW-UTK-401,Nainital Zoo Road Deodar Heritage Inn,Nainital,Nainital,Mid-range,2790,1.45,4.3,295,"wifi, heater, mountain_view, terrace, cafe, parking",0.9
+WW-UTK-402,Bhimtal Mehragaon Valley Fruit Orchard Stay,Nainital,Bhimtal,Budget,1240,0.85,4.4,185,"wifi, geyser, orchard_walk, valley_view, home_cooked_meals, parking",2.4
+WW-UTK-403,Mukteshwar Bhatelia Himalayan Ridge Chalets,Nainital,Mukteshwar,Luxury,6650,1.50,4.8,230,"fireplace, snow_peak_view, private_deck, bonfire, gourmet_dining, heater",2.8
+WW-UTK-404,Naukuchiatal Bhimtal Link Lakeview Cottages,Nainital,Naukuchiatal,Mid-range,2940,1.40,4.5,245,"wifi, heater, lake_view, kayaking_desk, restaurant, parking",1.1
+WW-UTK-405,Corbett Bailparao Sal Forest Safari Lodge,Nainital,Ramnagar,Luxury,7490,1.45,4.7,290,"wifi, pool, ac, forest_view, jeep_safari_desk, bonfire, spa",6.5
+WW-UTK-406,Landour St. Paul's Church Pine Cottage,Dehradun,Mussoorie,Luxury,8190,1.60,4.9,265,"wifi, fireplace, colonial_architecture, himalayan_view, bakery_cafe, heater",0.4
+WW-UTK-407,Mussoorie Waverley Convent Hill Homestay,Dehradun,Mussoorie,Budget,1320,0.80,4.2,190,"wifi, geyser, valley_view, garden, home_cooked_meals",1.5
+WW-UTK-408,Mussoorie Cart Mackenzie Road Mist Hotel,Dehradun,Mussoorie,Mid-range,2680,1.45,4.1,340,"wifi, heater, valley_view, restaurant, travel_desk, parking",1.9
+WW-UTK-409,Chakrata Budher Caves Alpine Meadow Camp,Dehradun,Chakrata,Mid-range,2490,1.40,4.6,165,"bonfire, heater, meadow_view, cave_trek_guide, dining_tent",6.8
+WW-UTK-410,Dehradun Rajpur Sal Forest Boutique Villas,Dehradun,Dehradun,Luxury,6340,1.25,4.7,280,"wifi, heated_pool, ac, greenery_view, spa, fine_dining, valet_parking",3.1
+WW-UTK-411,Rishikesh Secret Waterfall Tapovan Eco Hostel,Tehri Garhwal,Rishikesh,Budget,940,0.85,4.4,520,"wifi, ac, rooftop_cafe, waterfall_trek, yoga_space, locker",1.2
+WW-UTK-412,Rishikesh Vanprastha Ashram Ghat Suites,Pauri Garhwal,Rishikesh,Mid-range,2390,1.40,4.3,395,"wifi, ac, ganga_view, meditation_hall, pure_veg_dining",0.5
+WW-UTK-413,Rishikesh Atali Ganga Cliffside Adventure Resort,Tehri Garhwal,Rishikesh,Luxury,8450,1.55,4.9,310,"infinity_pool, ac, river_gorge_view, kayaking, bonfire, gourmet_dining",26.4
+WW-UTK-414,Haridwar Laljiwala Ganga Canal Budget Inn,Haridwar,Haridwar,Budget,910,1.25,3.8,360,"wifi, ac, geyser, pure_veg_restaurant, parking",1.9
+WW-UTK-415,Haridwar Arya Nagar Heritage Boutique Hotel,Haridwar,Haridwar,Mid-range,2280,1.35,4.2,290,"wifi, ac, elevator, pure_veg_buffet, travel_desk, parking",2.4
+WW-UTK-416,Auli Sun & Snow Ski Slope Resort,Chamoli,Auli,Luxury,8490,1.65,4.8,275,"central_heating, ski_in_out, nanda_devi_view, bonfire, spa, restaurant",0.4
+WW-UTK-417,Joshimath Ravigram Valley Pilgrim Lodge,Chamoli,Joshimath,Budget,1190,1.45,4.0,310,"wifi, geyser, heater, mountain_view, pure_veg_dining, parking",1.1
+WW-UTK-418,Badrinath Sheshnetra Lake View Pilgrim Inn,Chamoli,Badrinath,Mid-range,3240,1.65,4.2,380,"room_heater, oxygen_support, temple_view, pure_veg_meals, luggage_storage",0.6
+WW-UTK-419,Urgam Valley Kalpeshwar Temple Eco Homestay,Chamoli,Joshimath,Budget,970,0.85,4.6,140,"geyser, bonfire, valley_view, trek_guide, garhwali_meals",14.5
+WW-UTK-420,Harsil Sukhi Top Himalayan Panorama Chalets,Uttarkashi,Harsil,Luxury,6190,1.55,4.8,195,"fireplace, snow_peak_view, apple_orchard, bonfire, gourmet_dining, heater",3.8
+WW-UTK-421,Uttarkashi Tiloth Bhagirathi Riverfront Inn,Uttarkashi,Uttarkashi,Mid-range,2090,1.35,4.1,245,"wifi, heater, river_view, restaurant, parking",1.6
+WW-UTK-422,Sankri Osla Har Ki Dun Village Homestay,Uttarkashi,Sankri,Budget,1150,1.50,4.7,210,"bonfire, solar_geyser, wooden_architecture, guide_service, hot_meals",18.2
+WW-UTK-423,Kandikhal Chinyalisaur Tehri Lake Resort,Uttarkashi,Chinyalisaur,Mid-range,2450,0.85,4.3,165,"wifi, ac, lake_view, water_sports_desk, restaurant, parking",3.2
+WW-UTK-424,Almora Binsar Zero Point Pine Ridge Villa,Almora,Binsar,Luxury,6790,1.50,4.8,225,"fireplace, forest_view, guided_birding, stargazing_deck, gourmet_dining",1.4
+WW-UTK-425,Almora Baldhoti Himalayan Vista Cottages,Almora,Almora,Mid-range,2540,1.35,4.5,190,"wifi, heater, snow_peak_view, orchard_garden, bonfire, parking",2.1
+WW-UTK-426,Ranikhet Tarikhet Gandhi Kuti Heritage Stay,Almora,Ranikhet,Budget,1140,1.25,4.2,175,"wifi, geyser, valley_view, home_cooked_meals, parking",4.8
+WW-UTK-427,Munsiyari Kalamuni Top Snow View Camp,Pithoragarh,Munsiyari,Mid-range,2680,1.50,4.6,185,"heater, bonfire, panchachuli_view, trek_guide, dining_hall",9.5
+WW-UTK-428,Pithoragarh Mostamanu Temple Hilltop Inn,Pithoragarh,Pithoragarh,Budget,1010,0.85,4.2,165,"wifi, geyser, valley_panorama, trekking_trail, parking",4.2
+WW-UTK-429,Chaukori Dharamghar Himalayan Tea Resort,Pithoragarh,Chaukori,Luxury,5190,1.40,4.7,195,"fireplace, nanda_devi_view, tea_estate_walk, spa, gourmet_dining, parking",1.8
+WW-UTK-430,Guptkashi Lamgaundi Chaukhamba View Villa,Rudraprayag,Guptkashi,Luxury,6450,1.65,4.8,220,"heater, fireplace, mountain_panorama, helipad_transfer, pure_veg_fine_dining",1.6
+WW-UTK-431,Chopta Makku Math Winter Shrine Homestay,Rudraprayag,Chopta,Budget,1080,1.45,4.5,175,"geyser, bonfire, forest_view, trek_guide, garhwali_food",7.4
+WW-UTK-432,Rampur Nyalsu Kedarnath Highway Transit Hotel,Rudraprayag,Sonprayag,Mid-range,2590,1.65,4.0,390,"wifi, heater, river_view, pure_veg_restaurant, luggage_storage, parking",3.8
+WW-UTK-433,Corbett Patkot Sitabani Wilderness Camp,Nainital,Ramnagar,Mid-range,2890,0.85,4.5,235,"bonfire, ac, birding_trails, forest_view, buffet_dining, parking",6.2
+WW-UTK-434,Corbett Rathuadhab Ramganga Riverfront Lodge,Pauri Garhwal,Ramnagar,Luxury,7790,1.50,4.8,195,"private_plunge_pool, ac, river_view, mahseer_fishing, naturalist_walks, spa",21.5
+WW-UTK-435,Khatima Chakarpur Terai Forest Edge Hotel,Udham Singh Nagar,Khatima,Budget,1050,1.15,3.9,180,"wifi, ac, geyser, forest_view, restaurant, parking",3.1
+WW-UTK-436,Rudrapur Rampura Business & Transit Suites,Udham Singh Nagar,Rudrapur,Mid-range,2240,1.15,4.2,295,"wifi, ac, gym, conference_room, restaurant, valet_parking",1.4
+WW-UTK-437,Tehri Lambgaon Bhagirathi Lakeview Resort,Tehri Garhwal,New Tehri,Mid-range,2650,1.45,4.4,190,"wifi, heater, lake_view, boat_access, restaurant, parking",11.8
+WW-UTK-438,Kanatal Kaddukhal Surkanda Ridge Glamping,Tehri Garhwal,Kanatal,Luxury,5680,1.50,4.7,230,"heated_swiss_tents, bonfire, himalayan_view, stargazing_deck, gourmet_meals",1.6
+WW-UTK-439,Hindolakhal Devprayag Ridge Pine Inn,Tehri Garhwal,Devprayag,Budget,1020,0.80,4.1,145,"wifi, geyser, valley_view, pure_veg_dining, parking",8.5
+WW-UTK-440,Lansdowne Tarkeshwar Deodar Sanctuary Stay,Pauri Garhwal,Lansdowne,Luxury,5490,1.45,4.7,205,"fireplace, forest_view, guided_nature_walks, library, organic_dining, parking",3.4
+WW-UTK-441,Pauri Nagdev Temple Pine Crest Cottages,Pauri Garhwal,Pauri,Mid-range,2180,1.30,4.3,170,"wifi, heater, snow_peak_view, garden, restaurant, parking",1.8
+WW-UTK-442,Khirsu Chauthan Valley Apple & Oak Stay,Pauri Garhwal,Khirsu,Budget,1190,0.85,4.4,155,"geyser, bonfire, orchard_walk, mountain_view, home_cooked_meals",1.4
+WW-UTK-443,Champawat Nagnath Temple Heritage Lodge,Champawat,Champawat,Budget,990,1.25,4.1,140,"wifi, geyser, temple_view, pure_veg_restaurant, parking",0.6
+WW-UTK-444,Lohaghat Barakot Himalayan Pine Retreat,Champawat,Lohaghat,Mid-range,2340,1.30,4.4,165,"wifi, heater, valley_view, bonfire, kumaoni_dining, parking",7.8
+WW-UTK-445,Tanakpur Thuligad Purnagiri Pilgrim Camp,Champawat,Tanakpur,Budget,1080,1.45,3.9,345,"geyser, ac, pure_veg_meals, luggage_cloakroom, 24hr_desk",4.2
+WW-UTK-446,Bageshwar Loharkhet Pindari Trail Base Stay,Bageshwar,Kapkot,Budget,960,1.40,4.5,150,"bonfire, solar_geyser, valley_view, trek_guide, kumaoni_food",11.4
+WW-UTK-447,Kausani Garur Valley Tea & Pine Villa,Bageshwar,Kausani,Luxury,5280,1.40,4.7,185,"fireplace, trishul_view, tea_garden_walk, spa, gourmet_dining, parking",2.9
+WW-UTK-448,Mussoorie Kempty Bridge Valley Boutique Inn,Dehradun,Mussoorie,Mid-range,2790,1.45,4.2,265,"wifi, heater, waterfall_view, balcony, restaurant, parking",0.9
+WW-UTK-449,Nainital Jeolikote Pine & Orchard Manor,Nainital,Jeolikote,Luxury,6120,1.40,4.7,210,"wifi, fireplace, bird_watching, orchard_walk, fine_dining, parking",2.2
+WW-UTK-450,Rishikesh Rishilok Ganga Breeze Yoga Residency,Dehradun,Rishikesh,Mid-range,2240,1.35,4.3,310,"wifi, ac, yoga_shala, rooftop_cafe, pure_veg_dining, parking",1.4
+WW-UTK-451,Nainital Sher Ka Danda Ridge Boutique Stay,Nainital,Nainital,Luxury,7240,1.55,4.8,295,"wifi, fireplace, lake_view, private_balcony, fine_dining, valet_parking",1.5
+WW-UTK-452,Bhimtal Nal Damyanti Tal Heritage Homestay,Nainital,Bhimtal,Budget,1180,0.85,4.3,190,"wifi, geyser, lake_view, home_cooked_meals, parking",1.9
+WW-UTK-453,Mukteshwar Nathuakhan Stone & Pine Lodge,Nainital,Mukteshwar,Mid-range,2980,1.40,4.6,225,"heater, bonfire, orchard_walk, himalayan_view, cafe, parking",4.2
+WW-UTK-454,Ramgarh Malla Valley Peach Blossom Villa,Nainital,Ramgarh,Luxury,6480,1.45,4.7,205,"fireplace, snow_peak_view, orchard_garden, library, gourmet_dining, heater",1.6
+WW-UTK-455,Corbett Ringora Kosi River Safari Camp,Nainital,Ramnagar,Mid-range,3120,0.85,4.5,270,"bonfire, ac, river_access, jeep_safari_desk, buffet_dining, parking",2.5
+WW-UTK-456,Landour Woodstock Ridge Colonial Manor,Dehradun,Mussoorie,Luxury,8590,1.60,4.9,315,"wifi, fireplace, antique_interiors, valley_panorama, private_chef, heater",0.9
+WW-UTK-457,Mussoorie Galogi Powerhouse Creek Eco Inn,Dehradun,Mussoorie,Budget,1260,0.80,4.1,185,"wifi, geyser, stream_view, garden, parking",3.8
+WW-UTK-458,Mussoorie Barlowganj Heritage Clocktower Suites,Dehradun,Mussoorie,Mid-range,2740,1.45,4.2,330,"wifi, heater, mountain_view, restaurant, travel_desk, parking",2.4
+WW-UTK-459,Chakrata Ramtal Garden Pine Glamping,Dehradun,Chakrata,Mid-range,2590,1.40,4.6,180,"bonfire, heater, meadow_view, forest_trail, dining_tent",4.6
+WW-UTK-460,Dehradun Doon Valley Tea Estate Boutique Hotel,Dehradun,Dehradun,Luxury,5950,1.25,4.6,290,"wifi, pool, ac, tea_garden_view, spa, multi_cuisine_restaurant, valet_parking",3.8
+WW-UTK-461,Rishikesh Kyarki Village Hilltop Yoga Hostel,Tehri Garhwal,Rishikesh,Budget,920,0.85,4.4,480,"wifi, ac, rooftop_yoga_deck, ganga_view, cafe, locker",2.1
+WW-UTK-462,Rishikesh Swargashram Gita Kutir River Stay,Pauri Garhwal,Rishikesh,Mid-range,2440,1.40,4.3,410,"wifi, ac, ghat_access, meditation_hall, pure_veg_dining",0.4
+WW-UTK-463,Rishikesh Kodiyala Beachfront Luxury Camp,Tehri Garhwal,Rishikesh,Luxury,7690,1.50,4.8,260,"infinity_pool, ac, private_river_beach, bonfire, rafting_desk, fine_dining",24.2
+WW-UTK-464,Haridwar Gau Ghat Heritage Pilgrim Residency,Haridwar,Haridwar,Budget,960,1.35,3.9,395,"wifi, ac, geyser, ghat_view, pure_veg_restaurant",0.2
+WW-UTK-465,Haridwar Chandi Devi Foothill Ayurveda Resort,Haridwar,Haridwar,Luxury,5580,1.30,4.6,245,"wifi, pool, ac, forest_view, ayurveda_spa, pure_veg_fine_dining, parking",3.2
+WW-UTK-466,Auli Gorson Ridge Heated Snow Villas,Chamoli,Auli,Luxury,8390,1.65,4.8,255,"central_heating, ski_in_out, nanda_devi_view, bonfire, spa, restaurant",1.1
+WW-UTK-467,Joshimath Tapovan Road Pilgrim Comfort Inn,Chamoli,Joshimath,Budget,1220,1.45,4.0,325,"wifi, geyser, heater, mountain_view, pure_veg_dining, parking",1.3
+WW-UTK-468,Badrinath Bamni Village Alaknanda View Lodge,Chamoli,Badrinath,Mid-range,3190,1.65,4.2,360,"room_heater, oxygen_support, river_view, pure_veg_meals, luggage_storage",0.7
+WW-UTK-469,Deval Pindar River Valley Eco Homestay,Chamoli,Deval,Budget,950,0.80,4.4,130,"geyser, bonfire, river_view, trek_guide, garhwali_meals",1.5
+WW-UTK-470,Harsil Jhala Apple Orchard Riverside Chalets,Uttarkashi,Harsil,Luxury,6140,1.55,4.8,190,"fireplace, bhagirathi_view, apple_orchard, bonfire, gourmet_dining, heater",4.5
+WW-UTK-471,Uttarkashi Gyansu Bhagirathi Valley Hotel,Uttarkashi,Uttarkashi,Mid-range,2140,1.35,4.1,260,"wifi, heater, river_view, restaurant, parking",1.8
+WW-UTK-472,Sankri Jakhol Rupin Pass Trekker's Camp,Uttarkashi,Sankri,Budget,1180,1.50,4.6,195,"bonfire, solar_geyser, wooden_architecture, guide_service, hot_meals",14.6
+WW-UTK-473,Mori Naitwar Tons River Confluence Lodge,Uttarkashi,Mori,Mid-range,2390,0.85,4.4,155,"bonfire, river_view, fishing_access, forest_trail, dining_hall",8.4
+WW-UTK-474,Almora Binsar Kasar Ridge Heritage Villa,Almora,Binsar,Luxury,6850,1.50,4.8,240,"fireplace, himalayan_panorama, guided_birding, stargazing_deck, gourmet_dining",1.8
+WW-UTK-475,Almora Hawalbagh Kosi River Orchard Stay,Almora,Almora,Mid-range,2480,1.35,4.4,175,"wifi, heater, river_view, orchard_walk, bonfire, parking",6.5
+WW-UTK-476,Ranikhet Haidakhan Babaji Temple Ridge Inn,Almora,Ranikhet,Budget,1160,1.25,4.2,190,"wifi, geyser, mountain_view, pure_veg_meals, parking",5.2
+WW-UTK-477,Munsiyari Lilam Johar Valley Trekker's Lodge,Pithoragarh,Munsiyari,Budget,1140,1.45,4.5,165,"geyser, bonfire, river_gorge_view, trek_guide, kumaoni_food",11.8
+WW-UTK-478,Pithoragarh Chandak Aonla Ghat Mist Cottages,Pithoragarh,Pithoragarh,Mid-range,2290,1.30,4.3,180,"wifi, heater, valley_panorama, bonfire, restaurant, parking",4.6
+WW-UTK-479,Chaukori Patal Bhuvaneshwar Pine Resort,Pithoragarh,Chaukori,Luxury,5240,1.40,4.7,205,"fireplace, panchachuli_view, tea_garden_walk, spa, gourmet_dining, parking",2.4
+WW-UTK-480,Guptkashi Badasu Helipad Valley Boutique Stay,Rudraprayag,Guptkashi,Luxury,6390,1.65,4.7,240,"heater, fireplace, chaukhamba_view, helipad_shuttle, pure_veg_fine_dining",2.1
+WW-UTK-481,Chopta Pothibasa Tungnath Trail Eco Camp,Rudraprayag,Chopta,Mid-range,2740,1.55,4.6,275,"bonfire, heated_tents, forest_view, trek_guide, dining_tent",2.2
+WW-UTK-482,Karanprayag Langasu Alaknanda Riverside Inn,Rudraprayag,Rudraprayag,Budget,1020,0.85,4.1,170,"wifi, geyser, river_view, pure_veg_restaurant, parking",12.4
+WW-UTK-483,Corbett Bhakrakot Kosi Gorge Jungle Camp,Nainital,Ramnagar,Mid-range,2950,0.85,4.5,250,"bonfire, ac, forest_trail, birding_guide, buffet_dining, parking",8.8
+WW-UTK-484,Corbett Dikuli Ramganga Luxury Safari Villas,Nainital,Ramnagar,Luxury,7990,1.50,4.9,285,"private_plunge_pool, ac, river_view, jeep_safari_desk, spa, fine_dining",3.6
+WW-UTK-485,Haldwani Kathgodam Foothill Transit Hotel,Nainital,Haldwani,Budget,1150,1.20,3.9,460,"wifi, ac, geyser, railway_pickup, restaurant, parking",1.2
+WW-UTK-486,Rudrapur Pantnagar Highway Executive Suites,Udham Singh Nagar,Rudrapur,Mid-range,2290,1.15,4.2,315,"wifi, ac, gym, business_center, restaurant, valet_parking",2.8
+WW-UTK-487,Tehri Jakholi Bhagirathi Lakefront Chalets,Tehri Garhwal,New Tehri,Luxury,7280,1.55,4.7,220,"wifi, lake_view, infinity_deck, water_sports_access, restaurant, parking",3.5
+WW-UTK-488,Kanatal Chamba Ridge Apple Orchard Stay,Tehri Garhwal,Kanatal,Mid-range,2790,0.85,4.5,210,"heater, bonfire, orchard_walk, himalayan_view, cafe, parking",2.6
+WW-UTK-489,Devprayag Bahubazar Alaknanda Sangam Inn,Tehri Garhwal,Devprayag,Budget,1060,1.35,4.1,235,"wifi, ac, geyser, sangam_view, pure_veg_restaurant",0.5
+WW-UTK-490,Lansdowne Jaiharikhal Oak & Mist Heritage Villa,Pauri Garhwal,Lansdowne,Luxury,5620,1.45,4.7,215,"wifi, fireplace, forest_view, colonial_veranda, gourmet_dining, parking",2.2
+WW-UTK-491,Pauri Khirsu Ridge Himalayan View Cottages,Pauri Garhwal,Pauri,Mid-range,2240,1.30,4.3,180,"wifi, heater, snow_peak_view, garden, restaurant, parking",4.4
+WW-UTK-492,Kotdwar Durga Devi Temple Riverside Lodge,Pauri Garhwal,Kotdwar,Budget,1010,0.80,4.1,165,"wifi, ac, geyser, river_view, pure_veg_meals, parking",3.9
+WW-UTK-493,Champawat Hingla Devi Hilltop Pine Resort,Champawat,Champawat,Mid-range,2180,1.25,4.3,150,"wifi, heater, mountain_view, bonfire, restaurant, parking",2.8
+WW-UTK-494,Lohaghat Devidhura Oak Forest Eco Homestay,Champawat,Lohaghat,Budget,970,0.85,4.4,140,"geyser, bonfire, valley_view, kumaoni_food, parking",9.2
+WW-UTK-495,Tanakpur Banbasa Sharda Canal Transit Inn,Champawat,Tanakpur,Budget,1040,1.25,3.9,215,"wifi, ac, geyser, border_permit_desk, restaurant, parking",4.8
+WW-UTK-496,Bageshwar Furtiya Pindari Valley Eco Camp,Bageshwar,Kapkot,Budget,980,1.40,4.5,145,"bonfire, solar_geyser, valley_view, trek_guide, kumaoni_meals",13.2
+WW-UTK-497,Kausani Pingalkot Tea Estate Boutique Villa,Bageshwar,Kausani,Luxury,5390,1.40,4.7,195,"fireplace, trishul_view, tea_tasting, spa, gourmet_dining, parking",3.6
+WW-UTK-498,Mussoorie Hathipaon Park Estate Heritage Lodge,Dehradun,Mussoorie,Luxury,7840,1.55,4.8,260,"wifi, fireplace, forest_panorama, private_terrace, fine_dining, heater",3.9
+WW-UTK-499,Nainital Bhowali Shyamkhet Tea Garden Stay,Nainital,Bhowali,Mid-range,2680,0.85,4.5,215,"wifi, heater, tea_garden_view, bonfire, organic_cafe, parking",1.8
+WW-UTK-500,Rishikesh Tapovan Lakshman Jhula Skyview Resort,Tehri Garhwal,Rishikesh,Luxury,7450,1.50,4.8,340,"infinity_pool, ac, ganga_gorge_view, yoga_pavilion, ayurveda_spa, fine_dining",0.8

@@ -1,0 +1,201 @@
+destination_name,destination_type,season,travel_style,duration_days,group_size,accommodation_cost_per_day,food_cost_per_day,transport_cost_total,activity_cost_total,total_budget,currency
+Nainital,Hill Station,Summer Peak,Mid-Range,4,2,3800.0,1400.0,4500.0,2200.0,27500.0,INR
+Mussoorie,Hill Station,Summer Peak,Luxury,3,4,12500.0,3200.0,9000.0,4000.0,60100.0,INR
+Haridwar,Pilgrimage Site,Summer Peak,Budget,2,3,900.0,750.0,1800.0,500.0,5600.0,INR
+Rishikesh,Adventure Hub,Summer Peak,Budget,3,4,1400.0,1200.0,3200.0,6800.0,17800.0,INR
+Auli,Adventure Hub,Winter Peak,Luxury,4,2,14000.0,2800.0,12000.0,7500.0,86700.0,INR
+Kedarnath,Pilgrimage Site,Summer Peak,Budget,5,2,1800.0,1000.0,4500.0,1200.0,19700.0,INR
+Badrinath,Pilgrimage Site,Summer Peak,Mid-Range,5,4,4200.0,1800.0,14000.0,2000.0,46000.0,INR
+Jim Corbett National Park,Wildlife Sanctuary,Winter Peak,Luxury,3,4,16000.0,3500.0,8500.0,11000.0,78000.0,INR
+Chopta,Adventure Hub,Winter Peak,Budget,3,2,1600.0,900.0,3800.0,1500.0,12800.0,INR
+Valley of Flowers,Adventure Hub,Monsoon,Mid-Range,6,2,2800.0,1300.0,6500.0,2400.0,33500.0,INR
+Almora,Hill Station,Summer Peak,Mid-Range,4,2,3200.0,1100.0,4800.0,1200.0,23200.0,INR
+Ranikhet,Hill Station,Monsoon,Budget,3,1,950.0,500.0,1600.0,400.0,6350.0,INR
+Dhanaulti,Hill Station,Winter Peak,Mid-Range,2,2,3600.0,1300.0,3500.0,1600.0,14900.0,INR
+Rajaji National Park,Wildlife Sanctuary,Winter Peak,Mid-Range,2,3,4500.0,1600.0,3000.0,4800.0,20000.0,INR
+Rishikesh,Adventure Hub,Monsoon,Budget,2,2,800.0,700.0,1500.0,1200.0,5700.0,INR
+Nainital,Hill Station,Winter Peak,Luxury,3,2,11500.0,2400.0,7500.0,3000.0,52200.0,INR
+Mussoorie,Hill Station,Monsoon,Mid-Range,3,2,2600.0,1200.0,3800.0,1000.0,16200.0,INR
+Haridwar,Pilgrimage Site,Winter Peak,Mid-Range,2,4,3400.0,1500.0,4200.0,1000.0,15000.0,INR
+Auli,Adventure Hub,Summer Peak,Mid-Range,4,3,4000.0,1600.0,7500.0,3200.0,33100.0,INR
+Kedarnath,Pilgrimage Site,Winter Peak,Mid-Range,5,2,3500.0,1400.0,11000.0,4500.0,40000.0,INR
+Jim Corbett National Park,Wildlife Sanctuary,Summer Peak,Budget,2,4,2200.0,1400.0,3600.0,5200.0,16000.0,INR
+Chopta,Adventure Hub,Summer Peak,Mid-Range,3,4,4400.0,1800.0,8000.0,2400.0,29000.0,INR
+Almora,Hill Station,Winter Peak,Budget,4,1,1100.0,550.0,2100.0,600.0,9300.0,INR
+Ranikhet,Hill Station,Summer Peak,Luxury,4,2,10500.0,2200.0,8500.0,2500.0,61800.0,INR
+Dhanaulti,Hill Station,Summer Peak,Budget,2,3,1500.0,1100.0,2400.0,1200.0,8800.0,INR
+Badrinath,Pilgrimage Site,Winter Peak,Luxury,5,2,9500.0,2200.0,16000.0,3500.0,78000.0,INR
+Rishikesh,Adventure Hub,Winter Peak,Luxury,3,2,13000.0,2600.0,6500.0,5500.0,58800.0,INR
+Nainital,Hill Station,Monsoon,Budget,3,2,1200.0,800.0,2200.0,900.0,9100.0,INR
+Mussoorie,Hill Station,Winter Peak,Budget,3,4,2200.0,1500.0,3600.0,2000.0,16700.0,INR
+Haridwar,Pilgrimage Site,Monsoon,Budget,2,2,650.0,500.0,1200.0,300.0,3800.0,INR
+Jim Corbett National Park,Wildlife Sanctuary,Monsoon,Mid-Range,2,2,3200.0,1200.0,3200.0,2800.0,14800.0,INR
+Auli,Adventure Hub,Monsoon,Budget,4,1,1200.0,600.0,3200.0,800.0,11200.0,INR
+Valley of Flowers,Adventure Hub,Monsoon,Budget,6,3,1800.0,1350.0,6000.0,2700.0,27600.0,INR
+Kedarnath,Pilgrimage Site,Summer Peak,Luxury,4,2,11000.0,2400.0,18000.0,16000.0,87600.0,INR
+Chopta,Adventure Hub,Monsoon,Budget,3,1,900.0,450.0,2200.0,500.0,6750.0,INR
+Almora,Hill Station,Monsoon,Mid-Range,4,3,3000.0,1300.0,5200.0,1100.0,23500.0,INR
+Ranikhet,Hill Station,Winter Peak,Mid-Range,3,2,3300.0,1200.0,4600.0,1300.0,19400.0,INR
+Dhanaulti,Hill Station,Monsoon,Luxury,2,2,8500.0,2000.0,5500.0,1500.0,28000.0,INR
+Rajaji National Park,Wildlife Sanctuary,Summer Peak,Budget,2,2,1300.0,750.0,1800.0,2400.0,8300.0,INR
+Badrinath,Pilgrimage Site,Summer Peak,Budget,6,1,1100.0,550.0,3800.0,700.0,14400.0,INR
+Rishikesh,Adventure Hub,Summer Peak,Mid-Range,3,6,6500.0,2700.0,7500.0,11400.0,46500.0,INR
+Nainital,Hill Station,Summer Peak,Luxury,5,4,15000.0,3600.0,11000.0,6500.0,110500.0,INR
+Mussoorie,Hill Station,Summer Peak,Mid-Range,4,3,4800.0,1800.0,5400.0,2700.0,34500.0,INR
+Haridwar,Pilgrimage Site,Summer Peak,Luxury,2,2,9500.0,2200.0,4500.0,1800.0,29700.0,INR
+Auli,Adventure Hub,Winter Peak,Budget,4,3,2400.0,1350.0,5400.0,4200.0,24600.0,INR
+Jim Corbett National Park,Wildlife Sanctuary,Winter Peak,Mid-Range,3,4,5600.0,2000.0,5500.0,6400.0,34700.0,INR
+Chopta,Adventure Hub,Winter Peak,Luxury,3,2,9000.0,2100.0,9500.0,3200.0,46000.0,INR
+Valley of Flowers,Adventure Hub,Summer Peak,Mid-Range,7,2,3100.0,1400.0,7000.0,2200.0,40700.0,INR
+Rajaji National Park,Wildlife Sanctuary,Winter Peak,Luxury,2,2,11000.0,2400.0,4500.0,4600.0,35900.0,INR
+Kedarnath,Pilgrimage Site,Winter Peak,Budget,5,4,2600.0,1600.0,7200.0,2000.0,30200.0,INR
+Tehri,Adventure Hub,Summer Peak,Mid-Range,3,2,3600.0,1300.0,4200.0,3800.0,22700.0,INR
+Lansdowne,Hill Station,Winter Peak,Budget,2,3,1500.0,1050.0,2700.0,900.0,8700.0,INR
+Mukteshwar,Hill Station,Summer Peak,Luxury,4,2,11500.0,2500.0,7800.0,2600.0,66400.0,INR
+Gangotri,Pilgrimage Site,Summer Peak,Budget,5,2,1400.0,900.0,4800.0,800.0,17100.0,INR
+Yamunotri,Pilgrimage Site,Winter Peak,Mid-Range,5,4,3800.0,1600.0,13500.0,2400.0,42900.0,INR
+Munsiyari,Adventure Hub,Winter Peak,Mid-Range,5,2,3400.0,1300.0,9500.0,2200.0,35200.0,INR
+Kausani,Hill Station,Monsoon,Budget,3,2,1000.0,700.0,2500.0,600.0,8200.0,INR
+Bhimtal,Hill Station,Summer Peak,Mid-Range,3,4,4600.0,1800.0,5000.0,2800.0,27000.0,INR
+Binsar,Wildlife Sanctuary,Winter Peak,Luxury,3,2,12000.0,2400.0,7200.0,3000.0,53400.0,INR
+Chakrata,Hill Station,Summer Peak,Budget,3,4,1800.0,1200.0,3600.0,1600.0,14200.0,INR
+Hemkund Sahib,Pilgrimage Site,Monsoon,Budget,6,2,1600.0,1100.0,5600.0,1000.0,22800.0,INR
+Pangot,Wildlife Sanctuary,Winter Peak,Mid-Range,2,2,3500.0,1200.0,3200.0,2400.0,15000.0,INR
+Kanatal,Hill Station,Winter Peak,Luxury,2,2,9800.0,2200.0,5200.0,2500.0,31700.0,INR
+Joshimath,Adventure Hub,Winter Peak,Budget,4,3,1900.0,1200.0,4800.0,1800.0,19000.0,INR
+Rishikesh,Adventure Hub,Summer Peak,Luxury,4,2,14500.0,2800.0,7000.0,8500.0,84700.0,INR
+Nainital,Hill Station,Winter Peak,Budget,3,3,1650.0,1050.0,3000.0,1500.0,12600.0,INR
+Mussoorie,Hill Station,Monsoon,Luxury,3,2,9200.0,2100.0,5800.0,2200.0,41900.0,INR
+Haridwar,Pilgrimage Site,Winter Peak,Budget,2,1,550.0,350.0,900.0,200.0,2900.0,INR
+Auli,Adventure Hub,Summer Peak,Budget,4,2,1500.0,900.0,4400.0,2000.0,16000.0,INR
+Kedarnath,Pilgrimage Site,Summer Peak,Mid-Range,5,4,4800.0,1800.0,14000.0,6000.0,53000.0,INR
+Badrinath,Pilgrimage Site,Monsoon,Budget,5,2,1200.0,800.0,4200.0,600.0,14800.0,INR
+Jim Corbett National Park,Wildlife Sanctuary,Summer Peak,Mid-Range,3,2,4200.0,1400.0,4000.0,5600.0,26400.0,INR
+Chopta,Adventure Hub,Summer Peak,Budget,3,3,1500.0,1050.0,3600.0,1200.0,12450.0,INR
+Valley of Flowers,Adventure Hub,Monsoon,Luxury,6,2,8800.0,2000.0,12500.0,4500.0,81800.0,INR
+Almora,Hill Station,Summer Peak,Luxury,4,2,10200.0,2200.0,8200.0,2000.0,59800.0,INR
+Ranikhet,Hill Station,Summer Peak,Mid-Range,3,4,4400.0,1700.0,5600.0,1800.0,25700.0,INR
+Dhanaulti,Hill Station,Monsoon,Budget,2,2,950.0,650.0,1800.0,600.0,5600.0,INR
+Rajaji National Park,Wildlife Sanctuary,Monsoon,Budget,2,4,1600.0,1100.0,2200.0,2800.0,10400.0,INR
+Tehri,Adventure Hub,Winter Peak,Luxury,3,4,13500.0,3000.0,8500.0,9200.0,67200.0,INR
+Lansdowne,Hill Station,Summer Peak,Mid-Range,3,2,3400.0,1200.0,3800.0,1100.0,18700.0,INR
+Mukteshwar,Hill Station,Winter Peak,Mid-Range,3,2,3900.0,1300.0,4800.0,1500.0,21900.0,INR
+Gangotri,Pilgrimage Site,Winter Peak,Mid-Range,5,4,4000.0,1600.0,13000.0,2000.0,43000.0,INR
+Yamunotri,Pilgrimage Site,Summer Peak,Budget,5,2,1500.0,900.0,5000.0,900.0,17900.0,INR
+Munsiyari,Adventure Hub,Summer Peak,Budget,6,2,1600.0,1000.0,6200.0,1800.0,23600.0,INR
+Kausani,Hill Station,Winter Peak,Luxury,3,2,9600.0,2100.0,7500.0,1800.0,44400.0,INR
+Bhimtal,Hill Station,Winter Peak,Budget,2,2,1200.0,800.0,2000.0,1000.0,7000.0,INR
+Binsar,Wildlife Sanctuary,Summer Peak,Mid-Range,3,3,4500.0,1500.0,5400.0,2400.0,25800.0,INR
+Chakrata,Hill Station,Winter Peak,Mid-Range,3,2,3500.0,1200.0,4200.0,1400.0,19700.0,INR
+Hemkund Sahib,Pilgrimage Site,Summer Peak,Mid-Range,6,3,3600.0,1500.0,9500.0,2100.0,42200.0,INR
+Pangot,Wildlife Sanctuary,Summer Peak,Budget,2,1,950.0,450.0,1400.0,900.0,5100.0,INR
+Kanatal,Hill Station,Summer Peak,Mid-Range,2,4,4600.0,1600.0,4800.0,2200.0,19400.0,INR
+Joshimath,Adventure Hub,Summer Peak,Luxury,4,2,10500.0,2300.0,9000.0,4000.0,64200.0,INR
+Nainital,Hill Station,Monsoon,Mid-Range,3,4,3800.0,1500.0,4600.0,2000.0,22500.0,INR
+Mussoorie,Hill Station,Winter Peak,Luxury,4,2,13500.0,2600.0,8500.0,3600.0,76500.0,INR
+Haridwar,Pilgrimage Site,Summer Peak,Mid-Range,2,6,4800.0,2100.0,4800.0,1800.0,20400.0,INR
+Auli,Adventure Hub,Winter Peak,Mid-Range,4,4,6200.0,2000.0,9500.0,6800.0,49100.0,INR
+Jim Corbett National Park,Wildlife Sanctuary,Monsoon,Budget,2,2,1400.0,800.0,2000.0,1800.0,8200.0,INR
+Chopta,Adventure Hub,Winter Peak,Mid-Range,3,3,3800.0,1400.0,6800.0,2100.0,24500.0,INR
+Rishikesh,Adventure Hub,Winter Peak,Budget,3,2,1100.0,800.0,1800.0,3400.0,10900.0,INR
+Badrinath,Pilgrimage Site,Winter Peak,Budget,5,3,1800.0,1200.0,6500.0,1200.0,22700.0,INR
+Rishikesh,Adventure Hub,Monsoon,Mid-Range,3,2,2800.0,1100.0,2600.0,3200.0,17500.0,INR
+Nainital,Hill Station,Summer Peak,Budget,3,4,2400.0,1400.0,3800.0,2200.0,17400.0,INR
+Mussoorie,Hill Station,Winter Peak,Mid-Range,3,2,4200.0,1400.0,4500.0,2000.0,23300.0,INR
+Haridwar,Pilgrimage Site,Monsoon,Mid-Range,2,3,2400.0,1200.0,2600.0,800.0,10600.0,INR
+Auli,Adventure Hub,Summer Peak,Luxury,4,2,10800.0,2400.0,8800.0,4200.0,65800.0,INR
+Kedarnath,Pilgrimage Site,Monsoon,Budget,5,2,1300.0,850.0,4600.0,600.0,15950.0,INR
+Badrinath,Pilgrimage Site,Summer Peak,Luxury,5,4,14500.0,3200.0,19000.0,5500.0,113000.0,INR
+Jim Corbett National Park,Wildlife Sanctuary,Winter Peak,Budget,2,3,1800.0,1050.0,2800.0,3900.0,12400.0,INR
+Chopta,Adventure Hub,Monsoon,Mid-Range,3,2,2400.0,1100.0,4200.0,1200.0,15900.0,INR
+Valley of Flowers,Adventure Hub,Summer Peak,Budget,6,2,1700.0,1000.0,5800.0,1600.0,23600.0,INR
+Almora,Hill Station,Winter Peak,Luxury,4,2,9800.0,2200.0,7800.0,2200.0,58000.0,INR
+Ranikhet,Hill Station,Monsoon,Mid-Range,3,2,2500.0,1100.0,3600.0,900.0,15300.0,INR
+Dhanaulti,Hill Station,Winter Peak,Budget,2,4,1800.0,1300.0,2800.0,1400.0,10400.0,INR
+Rajaji National Park,Wildlife Sanctuary,Summer Peak,Mid-Range,2,2,3800.0,1300.0,2800.0,3600.0,16600.0,INR
+Tehri,Adventure Hub,Monsoon,Budget,2,2,1100.0,700.0,2000.0,1800.0,7400.0,INR
+Lansdowne,Hill Station,Winter Peak,Luxury,2,2,9200.0,2000.0,5200.0,1800.0,29400.0,INR
+Mukteshwar,Hill Station,Monsoon,Budget,3,1,900.0,450.0,1800.0,500.0,6350.0,INR
+Gangotri,Pilgrimage Site,Monsoon,Budget,5,3,1500.0,1050.0,5400.0,900.0,19050.0,INR
+Yamunotri,Pilgrimage Site,Summer Peak,Luxury,5,2,9600.0,2200.0,15500.0,3200.0,77700.0,INR
+Munsiyari,Adventure Hub,Winter Peak,Luxury,5,2,9500.0,2100.0,14000.0,3500.0,75500.0,INR
+Kausani,Hill Station,Summer Peak,Mid-Range,3,3,3600.0,1350.0,5200.0,1200.0,21250.0,INR
+Bhimtal,Hill Station,Monsoon,Luxury,3,2,8600.0,2000.0,4800.0,2000.0,38600.0,INR
+Binsar,Wildlife Sanctuary,Monsoon,Mid-Range,3,2,3200.0,1200.0,4400.0,1600.0,19200.0,INR
+Chakrata,Hill Station,Monsoon,Budget,2,2,950.0,650.0,2200.0,700.0,6100.0,INR
+Hemkund Sahib,Pilgrimage Site,Winter Peak,Budget,6,1,1100.0,550.0,4200.0,600.0,14700.0,INR
+Pangot,Wildlife Sanctuary,Winter Peak,Luxury,2,2,9400.0,2100.0,4800.0,2800.0,30600.0,INR
+Kanatal,Hill Station,Monsoon,Mid-Range,2,2,2700.0,1100.0,3200.0,1000.0,11800.0,INR
+Joshimath,Adventure Hub,Monsoon,Budget,4,2,1200.0,800.0,4200.0,900.0,13100.0,INR
+Nainital,Hill Station,Winter Peak,Mid-Range,4,2,3600.0,1300.0,4200.0,2000.0,25800.0,INR
+Mussoorie,Hill Station,Summer Peak,Budget,3,2,1600.0,900.0,2400.0,1400.0,11300.0,INR
+Haridwar,Pilgrimage Site,Winter Peak,Luxury,2,4,12000.0,2800.0,6000.0,2400.0,38000.0,INR
+Rishikesh,Adventure Hub,Winter Peak,Mid-Range,4,2,3800.0,1400.0,3400.0,4800.0,29000.0,INR
+Auli,Adventure Hub,Winter Peak,Luxury,5,4,18500.0,3800.0,16000.0,14000.0,141500.0,INR
+Kedarnath,Pilgrimage Site,Summer Peak,Budget,5,6,3600.0,2400.0,9500.0,3000.0,42500.0,INR
+Badrinath,Pilgrimage Site,Winter Peak,Mid-Range,5,2,3700.0,1400.0,10500.0,1800.0,37800.0,INR
+Jim Corbett National Park,Wildlife Sanctuary,Summer Peak,Luxury,3,2,13000.0,2600.0,6500.0,8200.0,61500.0,INR
+Chopta,Adventure Hub,Summer Peak,Luxury,3,2,8800.0,2000.0,8500.0,2600.0,43500.0,INR
+Valley of Flowers,Adventure Hub,Winter Peak,Mid-Range,6,2,3000.0,1300.0,7200.0,2000.0,35000.0,INR
+Almora,Hill Station,Monsoon,Budget,3,2,1000.0,700.0,2400.0,600.0,8100.0,INR
+Ranikhet,Hill Station,Winter Peak,Budget,3,3,1500.0,1050.0,3000.0,900.0,11550.0,INR
+Dhanaulti,Hill Station,Summer Peak,Mid-Range,2,2,3800.0,1300.0,3600.0,1600.0,15400.0,INR
+Rajaji National Park,Wildlife Sanctuary,Monsoon,Mid-Range,2,3,3400.0,1350.0,2800.0,3000.0,15300.0,INR
+Tehri,Adventure Hub,Summer Peak,Luxury,3,2,11500.0,2400.0,6500.0,6800.0,55000.0,INR
+Lansdowne,Hill Station,Monsoon,Budget,2,2,900.0,650.0,1800.0,500.0,5400.0,INR
+Mukteshwar,Hill Station,Summer Peak,Mid-Range,4,3,4500.0,1650.0,5600.0,1800.0,32000.0,INR
+Gangotri,Pilgrimage Site,Summer Peak,Luxury,5,4,13500.0,3000.0,18500.0,4000.0,105000.0,INR
+Yamunotri,Pilgrimage Site,Monsoon,Budget,5,2,1250.0,800.0,4800.0,700.0,15750.0,INR
+Munsiyari,Adventure Hub,Monsoon,Budget,5,1,950.0,450.0,3600.0,800.0,11400.0,INR
+Kausani,Hill Station,Summer Peak,Budget,3,4,1800.0,1200.0,4000.0,1200.0,14200.0,INR
+Bhimtal,Hill Station,Winter Peak,Mid-Range,3,2,3700.0,1300.0,3800.0,1800.0,20600.0,INR
+Nainital,Hill Station,Monsoon,Luxury,3,4,9800.0,2400.0,6200.0,2400.0,45200.0,INR
+Mussoorie,Hill Station,Summer Peak,Budget,4,1,1100.0,550.0,2200.0,1100.0,9900.0,INR
+Haridwar,Pilgrimage Site,Summer Peak,Mid-Range,2,2,3200.0,1100.0,2800.0,900.0,12300.0,INR
+Rishikesh,Adventure Hub,Summer Peak,Budget,3,6,2400.0,1800.0,4200.0,9000.0,25800.0,INR
+Auli,Adventure Hub,Winter Peak,Mid-Range,4,2,4600.0,1400.0,7800.0,4800.0,36600.0,INR
+Kedarnath,Pilgrimage Site,Winter Peak,Luxury,4,2,11500.0,2400.0,22000.0,18000.0,95600.0,INR
+Badrinath,Pilgrimage Site,Monsoon,Mid-Range,5,3,3100.0,1350.0,8500.0,1500.0,32250.0,INR
+Jim Corbett National Park,Wildlife Sanctuary,Summer Peak,Budget,2,2,1500.0,850.0,2400.0,3200.0,10300.0,INR
+Chopta,Adventure Hub,Winter Peak,Budget,3,4,2200.0,1400.0,5600.0,2400.0,18800.0,INR
+Valley of Flowers,Adventure Hub,Monsoon,Mid-Range,6,4,4800.0,2000.0,11500.0,4800.0,57100.0,INR
+Almora,Hill Station,Summer Peak,Budget,4,3,1650.0,1050.0,3600.0,1200.0,15600.0,INR
+Ranikhet,Hill Station,Winter Peak,Luxury,3,2,9400.0,2100.0,7400.0,2000.0,43900.0,INR
+Dhanaulti,Hill Station,Monsoon,Mid-Range,2,3,2600.0,1200.0,3400.0,1200.0,12200.0,INR
+Rajaji National Park,Wildlife Sanctuary,Winter Peak,Budget,2,4,1800.0,1200.0,2600.0,3600.0,12200.0,INR
+Tehri,Adventure Hub,Winter Peak,Budget,2,2,1300.0,800.0,2400.0,2800.0,9400.0,INR
+Lansdowne,Hill Station,Summer Peak,Luxury,3,2,10200.0,2200.0,6400.0,2100.0,45700.0,INR
+Mukteshwar,Hill Station,Winter Peak,Budget,3,2,1300.0,800.0,2800.0,900.0,10000.0,INR
+Gangotri,Pilgrimage Site,Summer Peak,Mid-Range,5,2,3600.0,1300.0,9200.0,1400.0,35100.0,INR
+Yamunotri,Pilgrimage Site,Winter Peak,Luxury,5,4,13200.0,3000.0,18000.0,4200.0,103200.0,INR
+Munsiyari,Adventure Hub,Summer Peak,Mid-Range,6,4,5200.0,2000.0,13500.0,3600.0,60300.0,INR
+Kausani,Hill Station,Winter Peak,Budget,3,1,950.0,500.0,2200.0,500.0,7050.0,INR
+Bhimtal,Hill Station,Summer Peak,Budget,2,2,1400.0,800.0,2200.0,1200.0,7800.0,INR
+Binsar,Wildlife Sanctuary,Winter Peak,Mid-Range,3,4,5400.0,1800.0,6800.0,3200.0,31600.0,INR
+Chakrata,Hill Station,Summer Peak,Luxury,3,2,9600.0,2100.0,6600.0,2400.0,44100.0,INR
+Hemkund Sahib,Pilgrimage Site,Monsoon,Mid-Range,6,2,2900.0,1300.0,7600.0,1800.0,34600.0,INR
+Pangot,Wildlife Sanctuary,Monsoon,Budget,2,2,950.0,650.0,1800.0,800.0,5800.0,INR
+Kanatal,Hill Station,Winter Peak,Budget,2,3,1650.0,1050.0,2700.0,1200.0,9300.0,INR
+Joshimath,Adventure Hub,Winter Peak,Luxury,4,4,14500.0,3200.0,14000.0,6400.0,91200.0,INR
+Rishikesh,Adventure Hub,Monsoon,Luxury,3,2,9800.0,2200.0,5200.0,3800.0,45000.0,INR
+Nainital,Hill Station,Winter Peak,Budget,4,2,1400.0,850.0,3200.0,1400.0,13600.0,INR
+Mussoorie,Hill Station,Monsoon,Budget,3,4,1800.0,1200.0,2800.0,1200.0,13000.0,INR
+Haridwar,Pilgrimage Site,Monsoon,Luxury,2,2,8200.0,2000.0,3800.0,1200.0,25400.0,INR
+Auli,Adventure Hub,Monsoon,Mid-Range,4,2,2800.0,1200.0,5600.0,1600.0,23200.0,INR
+Kedarnath,Pilgrimage Site,Summer Peak,Mid-Range,5,2,4200.0,1400.0,10500.0,3600.0,42100.0,INR
+Badrinath,Pilgrimage Site,Winter Peak,Budget,6,1,1200.0,550.0,4500.0,800.0,15800.0,INR
+Jim Corbett National Park,Wildlife Sanctuary,Winter Peak,Luxury,3,6,22000.0,4800.0,12000.0,15000.0,107400.0,INR
+Chopta,Adventure Hub,Summer Peak,Mid-Range,3,2,3600.0,1300.0,6200.0,1800.0,22700.0,INR
+Valley of Flowers,Adventure Hub,Summer Peak,Luxury,6,2,10200.0,2300.0,13500.0,4200.0,92700.0,INR
+Almora,Hill Station,Winter Peak,Mid-Range,4,4,4800.0,1800.0,6400.0,2000.0,34800.0,INR
+Ranikhet,Hill Station,Summer Peak,Budget,3,2,1400.0,800.0,2800.0,1000.0,10400.0,INR
+Dhanaulti,Hill Station,Winter Peak,Luxury,2,4,13000.0,2800.0,6500.0,3200.0,41300.0,INR
+Rajaji National Park,Wildlife Sanctuary,Summer Peak,Luxury,2,2,10500.0,2300.0,4200.0,4400.0,34200.0,INR
+Tehri,Adventure Hub,Monsoon,Mid-Range,2,4,3400.0,1400.0,3600.0,3200.0,16400.0,INR
+Lansdowne,Hill Station,Winter Peak,Mid-Range,3,3,3800.0,1350.0,4200.0,1350.0,21000.0,INR
+Mukteshwar,Hill Station,Monsoon,Luxury,3,2,8800.0,2000.0,5400.0,1600.0,39400.0,INR
+Gangotri,Pilgrimage Site,Winter Peak,Budget,5,2,1500.0,900.0,5200.0,900.0,18100.0,INR
+Yamunotri,Pilgrimage Site,Summer Peak,Mid-Range,5,3,3900.0,1500.0,11000.0,2100.0,40100.0,INR
+Munsiyari,Adventure Hub,Winter Peak,Budget,5,2,1500.0,900.0,5800.0,1400.0,19200.0,INR
+Kausani,Hill Station,Monsoon,Mid-Range,3,2,2500.0,1100.0,3800.0,900.0,15500.0,INR
+Bhimtal,Hill Station,Monsoon,Budget,2,4,1500.0,1100.0,2400.0,1000.0,8600.0,INR

@@ -1,1 +1,15 @@
 
+ipykernel
+joblib
+matplotlib
+nltk
+numpy
+pandas
+prophet
+scikit-learn
+seaborn
+fastapi
+pydantic
+uvicorn
+httpx
+python-dotenv
