@@ -23,3 +23,4 @@ class  BudgetRequest(BaseModel):
                                                                             description='Time of Year')]
     duration_days : Annotated[int,Field(...,ge=1,le=10,examples=[3],description='Number of days')]
     group_size : Annotated[int , Field(...,ge = 1, le = 10 ,examples=[2],description='Number of travelers')]  
+

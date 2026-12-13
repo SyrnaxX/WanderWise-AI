@@ -6,7 +6,7 @@ nltk
 numpy
 pandas
 prophet
-scikit-learn
+scikit-learn==1.6.1
 seaborn
 fastapi
 pydantic

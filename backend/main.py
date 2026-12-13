@@ -43,6 +43,7 @@ from src.itinerary.itinerary_engine import (
 )
 
 from src.budget.budget_engine import calculate_trip_budget
+from src.sentiment.sentiment_engine import predict_sentiment
 
 
 # ==================================================
@@ -242,3 +243,6 @@ def get_budget(req: BudgetRequest):
             status_code=500,
             detail=f"Budget calculation failed: {str(e)}"
         )
+@app.post("/analyze-sentiment")
+def analyze_review(review: str):
+    return predict_sentiment(review)
